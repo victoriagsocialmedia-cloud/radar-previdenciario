@@ -1,0 +1,4 @@
+{
+  "ultima_busca": "2026-12-03T07:16:00-03:00",
+  "observacao": "Horário (Brasília) da última rodada concluída do Radar. A próxima rodada busca notícias publicadas desde esta data, para recuperar períodos em que a rotina não rodou (limite de uso, pausa ou falha)."
+}

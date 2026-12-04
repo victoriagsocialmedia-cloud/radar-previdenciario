@@ -2505,5 +2505,35 @@
   "gancho": "Muita gente começou na roça ainda jovem, mas só tem documento de anos depois. Um projeto aprovado numa comissão da Câmara trata exatamente disso.",
   "desenvolvimento": "1) O projeto ainda não é lei: falta passar por outras comissões, pelo Senado e pela sanção. 2) Mesmo hoje, a Justiça já aceita testemunhas para provar o trabalho rural anterior ao documento mais antigo, desde que exista algum início de prova material. 3) Reúna o que tiver: notas do produtor, ficha do sindicato, certidões, documentos escolares ou de saúde que indiquem a lida no campo.",
   "cta": "Salve e compartilhe com quem trabalhou na roça. Em caso de dúvida sobre os documentos do seu pedido, busque orientação de um profissional de confiança."
+ },
+ {
+  "id": "n91",
+  "date": "2026-12-03",
+  "title": "Projeto na Câmara quer impedir que o INSS negue ou suspenda benefício quando o sistema de biometria falhar (PL 6062/2026)",
+  "subtema": "Biometria obrigatória: prazo mínimo de 30 dias e suspensão do prazo quando a coleta ou a verificação estiver indisponível",
+  "beneficio": "Outros assuntos",
+  "theme": "Legislativo",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "Concessão e Revisão de Benefício Previdenciário",
+   "BPC - Idoso",
+   "BPC - Deficiente"
+  ],
+  "oportunidade": 2,
+  "publico": "Quem está pedindo ou já recebe aposentadoria, pensão ou BPC e ainda precisa cadastrar ou atualizar a biometria exigida pelo INSS.",
+  "pq_vender": "O medo de ter o pedido negado ou o benefício bloqueado por causa da biometria é comum, e a pauta permite orientar sobre prazos, notificações e o que fazer se o benefício for suspenso ou o pedido for encerrado sem análise.",
+  "o_que": "A deputada Renata Abreu (Podemos-SP) apresentou na Câmara, em 2/12/2026, o PL 6062/2026, que altera a Lei 15.077/2024 (biometria para conceder, manter e renovar benefícios como aposentadorias, pensões e BPC). A biometria continua obrigatória, mas o segurado teria no mínimo 30 dias, contados da notificação, para regularizar o cadastro. Se a coleta ou a verificação estiver indisponível por motivo que não depende dele (sistema fora do ar, primeira data de atendimento depois do fim do prazo, comprovada por protocolo, ou município em emergência ou calamidade reconhecida pelo governo federal), o prazo fica suspenso e o INSS não pode negar, encerrar sem análise, bloquear ou suspender o benefício. Hoje nada muda: o projeto acabou de ser apresentado, ainda vai passar pelas comissões, pelo Senado e pela sanção, e o texto pode mudar.",
+  "source": "Previdenciarista (com informações da Câmara dos Deputados)",
+  "source_type": "Portal",
+  "url": "https://previdenciarista.com/blog/pl-inss-nao-corte-beneficio-sem-biometria-se-o-sistema-falhar",
+  "confirmar": "Conferir a ficha de tramitação do PL 6062/2026 no site da Câmara (camara.leg.br, idProposicao=2661288), que não abriu na leitura automática; conferir autoria, data de apresentação e o texto antes de publicar.",
+  "outlets": 3,
+  "urgent": "não",
+  "hook1": "Seu benefício pode ser cortado se o sistema de biometria do INSS falhar?",
+  "hook2": "Biometria do INSS: um projeto quer dar prazo mínimo de 30 dias. Veja o que muda (e o que ainda não mudou).",
+  "formato": "Reels/TikTok",
+  "gancho": "A biometria virou exigência para pedir e manter benefício no INSS. E se o sistema estiver fora do ar? Um projeto novo na Câmara trata disso.",
+  "desenvolvimento": "1) O projeto ainda não é lei: foi apresentado agora e precisa passar pela Câmara, pelo Senado e pela sanção. 2) A proposta prevê pelo menos 30 dias para regularizar a biometria e proíbe negar ou suspender o benefício enquanto o sistema estiver indisponível por motivo alheio ao segurado. 3) Hoje, fique atento às notificações do Meu INSS e guarde protocolos e comprovantes de agendamento, porque eles podem ajudar se houver bloqueio ou negativa.",
+  "cta": "Salve e mande para quem recebe aposentadoria, pensão ou BPC. Se o seu benefício foi bloqueado ou o pedido foi encerrado por causa da biometria, busque orientação de um profissional de confiança."
  }
 ]

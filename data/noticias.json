@@ -2417,5 +2417,35 @@
   "gancho": "O STJ decidiu nesta semana: o prazo para revisar a aposentadoria do INSS é um só, de 10 anos, e pedir revisão no INSS não reinicia esse prazo.",
   "desenvolvimento": "1) Os 10 anos contam a partir do mês seguinte ao primeiro pagamento do benefício: confira na carta de concessão quando você começou a receber. 2) O pedido de revisão feito no INSS não 'zera' o relógio: se você está perto dos 10 anos, o tempo continua correndo. 3) A decisão ainda pode ter embargos e o acórdão não foi publicado, mas já orienta os tribunais: vale conferir o cálculo agora, com a carta de concessão e o CNIS em mãos.",
   "cta": "Salve este vídeo e mande para quem se aposentou há quase 10 anos. Se tiver dúvida sobre o seu cálculo, procure orientação de um profissional de confiança antes que o prazo termine."
+ },
+ {
+  "id": "n88",
+  "date": "2026-12-03",
+  "title": "Mutirão do INSS neste fim de semana (5 e 6/12): 8.547 vagas de perícia médica e avaliação social em 16 estados e no DF",
+  "subtema": "Mutirão de perícia médica (cerca de 7,3 mil vagas) e avaliação social do BPC (cerca de 1,2 mil vagas), incluindo teleavaliação em agências conectadas",
+  "beneficio": "Benefício por Incapacidade",
+  "theme": "Perícia e filas",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Auxílio por Incapacidade Temporária",
+   "BPC - Deficiente",
+   "BPC - Idoso"
+  ],
+  "oportunidade": 2,
+  "publico": "Quem aguarda perícia do auxílio por incapacidade ou avaliação social do BPC nas agências listadas, sobretudo no Nordeste (CE, PE, PB, MA, AL), no DF, em MT e em SP.",
+  "pq_vender": "Gera dúvida imediata sobre como conseguir vaga e o que levar, abrindo espaço para orientação sobre a documentação médica e social do pedido.",
+  "o_que": "O INSS abriu 8.547 vagas extras para sábado e domingo (5 e 6/12) em agências de 16 estados e do Distrito Federal. Pela lista da nota, são cerca de 7.312 vagas de perícia médica (as maiores ofertas em Fortaleza, Caruaru, João Pessoa, Taguatinga e Várzea Grande, além de teleavaliação nas agências conectadas de Araguaína/TO e Canoinhas/SC) e cerca de 1.238 de avaliação social do BPC (Fortaleza, Maceió, Arapiraca, São Luís, Aracaju e Penha/SP, entre outras). A soma por cidade dá 8.550, três a mais que o total oficial. Para ser atendido é preciso agendar pelo site ou aplicativo Meu INSS ou pela Central 135. Nas agências só com perícia haverá assistentes sociais de apoio. A nota não informa critérios de prioridade, horários nem documentos.",
+  "source": "gov.br/inss",
+  "source_type": "Oficial",
+  "url": "https://www.gov.br/inss/pt-br/assuntos/mutirao-de-atendimentos-do-inss-oferece-8-5-mil-vagas-neste-fim-de-semana-5-e-6-12",
+  "confirmar": "Nota lida no gov.br/inss (publicada em 03/12/2026 às 18h14). Conferir unidades, vagas e horários no Meu INSS ou na Central 135 antes de publicar; a nota não traz critérios de elegibilidade nem lista de documentos.",
+  "outlets": 1,
+  "urgent": "sim",
+  "hook1": "Mutirão do INSS neste sábado e domingo: sua perícia pode sair antes?",
+  "hook2": "8,5 mil vagas extras de perícia e avaliação do BPC: a sua agência está na lista?",
+  "formato": "Reels/TikTok",
+  "gancho": "Neste fim de semana, 5 e 6 de dezembro, o INSS faz mutirão com 8,5 mil vagas de perícia e avaliação social. Veja se a sua agência está na lista.",
+  "desenvolvimento": "1) As vagas estão em agências específicas de 16 estados e do DF, com mais oferta no Ceará, Pernambuco, Paraíba e DF: confira a lista na nota do INSS. 2) Só é atendido quem agendar pelo Meu INSS ou pela Central 135, e as vagas são limitadas. 3) Leve laudos, exames e receitas atualizados (para a perícia) ou o CadÚnico em dia e documentos da família (para a avaliação do BPC).",
+  "cta": "Salve este vídeo e mande para quem está esperando perícia ou avaliação do BPC. Se tiver dúvida sobre o seu pedido, busque orientação de um profissional de confiança."
  }
 ]

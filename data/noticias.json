@@ -2388,5 +2388,34 @@
   "gancho": "Hoje, em muitas cidades do interior, a ação contra o INSS corre no fórum estadual. Isso vai mudar aos poucos.",
   "desenvolvimento": "1) A mudança vale só para ações novas: quem já tem processo em andamento continua onde está. 2) A transição será por etapas anuais e por região; os tribunais ainda vão definir as cidades e as datas. 3) A Justiça Federal promete ampliar pontos de atendimento e inclusão digital no interior.",
   "cta": "Salve este post e compartilhe com quem mora no interior. Se você tem um benefício negado e dúvidas sobre o caminho a seguir, busque orientação profissional."
+ },
+ {
+  "id": "n87",
+  "date": "2026-12-03",
+  "title": "STJ decide: pedir revisão ao INSS não reabre o prazo de 10 anos para revisar a aposentadoria (Tema 1.370)",
+  "subtema": "Decadência na revisão de benefício (tese do '10 + 10' afastada)",
+  "beneficio": "Outros assuntos",
+  "servico": "Revisões e descontos indevidos",
+  "servicos_site": [
+   "Revisão de Aposentadoria",
+   "Concessão e Revisão de Benefício Previdenciário"
+  ],
+  "oportunidade": 3,
+  "publico": "Aposentados e pensionistas do INSS que pensam em revisar o benefício, sobretudo os que se aposentaram há 8 ou 9 anos ou que fizeram pedido de revisão no INSS e ainda esperam resposta.",
+  "pq_vender": "Quem tem um possível erro no cálculo passa a ter um único prazo de 10 anos, sem 'segunda chance' pelo pedido administrativo, o que gera procura por análise do benefício antes que o prazo vença.",
+  "o_que": "Em 3/12/2026, a Primeira Seção do STJ julgou o Tema 1.370 (recursos repetitivos), com relatoria do ministro Gurgel de Faria. Segundo as reportagens, a maioria entendeu que o prazo de 10 anos para pedir a revisão do ato de concessão (art. 103 da Lei 8.213/1991) conta a partir do primeiro dia do mês seguinte ao recebimento da primeira parcela, e que um pedido de revisão feito ao INSS não suspende, não interrompe e não reinicia essa contagem. Ficou afastada a chamada 'dupla decadência' ou tese do '10 + 10', defendida pelo IBDP. A decisão não foi unânime: a ministra Regina Helena Costa ficou vencida (o Previdenciarista diz que o ministro Marco Aurélio Bellizze a acompanhou). Quem perde: quem contava com o pedido administrativo para ganhar mais 10 anos. Quem precisa agir: quem está perto de completar 10 anos de benefício e tem dúvida sobre o cálculo. O acórdão ainda não foi publicado e cabem embargos de declaração; não há notícia de modulação. A tese do repetitivo orienta todos os tribunais. A Gazeta Mercantil cita os REsps 2.205.049/RS, 2.178.138/SC e 2.225.369/RS (números não conferidos no site do STJ). Esta linha atualiza a pauta n36, que tratava do julgamento ainda pendente.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/tema-1-370-stj-conclui-que-prazo-para-revisao-de-aposentadoria-e-unico/",
+  "confirmar": "Conferir a tese oficial e os números dos REsps na página de repetitivos do STJ (Tema 1.370) e na notícia da Secretaria de Comunicação do STJ; o acórdão ainda não foi publicado. Fontes lidas: Previdenciarista, Gazeta Mercantil, Folhapress (via Tribuna Online e TNH1) e Brasil em Folhas, todas de 04/12/2026. Não li o site do STJ.",
+  "theme": "Revisão e cálculo",
+  "outlets": 5,
+  "urgent": "sim",
+  "hook1": "Pediu revisão no INSS achando que ganhou mais tempo? O STJ acabou de dizer que não.",
+  "hook2": "Aposentado há quase 10 anos? O prazo para revisar o seu benefício pode estar acabando.",
+  "formato": "Reels/TikTok",
+  "gancho": "O STJ decidiu nesta semana: o prazo para revisar a aposentadoria do INSS é um só, de 10 anos, e pedir revisão no INSS não reinicia esse prazo.",
+  "desenvolvimento": "1) Os 10 anos contam a partir do mês seguinte ao primeiro pagamento do benefício: confira na carta de concessão quando você começou a receber. 2) O pedido de revisão feito no INSS não 'zera' o relógio: se você está perto dos 10 anos, o tempo continua correndo. 3) A decisão ainda pode ter embargos e o acórdão não foi publicado, mas já orienta os tribunais: vale conferir o cálculo agora, com a carta de concessão e o CNIS em mãos.",
+  "cta": "Salve este vídeo e mande para quem se aposentou há quase 10 anos. Se tiver dúvida sobre o seu cálculo, procure orientação de um profissional de confiança antes que o prazo termine."
  }
 ]

@@ -2535,5 +2535,35 @@
   "gancho": "A biometria virou exigência para pedir e manter benefício no INSS. E se o sistema estiver fora do ar? Um projeto novo na Câmara trata disso.",
   "desenvolvimento": "1) O projeto ainda não é lei: foi apresentado agora e precisa passar pela Câmara, pelo Senado e pela sanção. 2) A proposta prevê pelo menos 30 dias para regularizar a biometria e proíbe negar ou suspender o benefício enquanto o sistema estiver indisponível por motivo alheio ao segurado. 3) Hoje, fique atento às notificações do Meu INSS e guarde protocolos e comprovantes de agendamento, porque eles podem ajudar se houver bloqueio ou negativa.",
   "cta": "Salve e mande para quem recebe aposentadoria, pensão ou BPC. Se o seu benefício foi bloqueado ou o pedido foi encerrado por causa da biometria, busque orientação de um profissional de confiança."
+ },
+ {
+  "id": "n92",
+  "date": "2026-12-04",
+  "title": "TRF3: pessoa com autismo nível 1 pode receber BPC mesmo que a perícia diga que ela consegue trabalhar",
+  "subtema": "BPC à pessoa com deficiência: TEA nível 1, capacidade laboral não afasta deficiência e avaliação biopsicossocial (TNU Tema 376)",
+  "beneficio": "BPC/LOAS",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "BPC - Deficiente"
+  ],
+  "oportunidade": 3,
+  "publico": "Famílias de baixa renda com pessoa autista (inclusive nível 1 de suporte) ou com outra deficiência que tiveram o BPC negado porque a perícia apontou capacidade para trabalhar.",
+  "pq_vender": "Muitos pedidos de BPC de pessoas autistas são negados com o argumento de que a pessoa pode trabalhar; a decisão mostra que esse critério sozinho não basta, o que leva famílias a revisar negativas e buscar orientação sobre o pedido.",
+  "o_que": "A 8ª Turma do TRF da 3ª Região (SP e MS), por unanimidade e com relatoria da desembargadora Denise Neves Abade, reformou sentença da Vara Única de Angatuba (SP) e concedeu o BPC a uma mulher com autismo nível 1 e TDAH, sem renda própria, que mora com os pais e uma irmã adolescente; a única renda da família é a aposentadoria de um salário mínimo do pai. A perícia tinha dito que ela tinha capacidade para trabalhar, e o INSS negou. O tribunal entendeu que a lei do BPC não exige incapacidade para o trabalho desde 2011: o que conta é um impedimento de longo prazo que, junto com barreiras do dia a dia, dificulta a participação plena na sociedade. Citou a Lei Berenice Piana (autista é pessoa com deficiência para todos os fins, sem distinguir nível de suporte), a tese da TNU no Tema 376 (deficiência no TEA deve ser vista de forma biopsicossocial, não só pelo laudo médico) e o estudo social (acompanhamento no CAPS, remédio contínuo não fornecido pelo SUS, apoio diário da mãe). Um único emprego de 10 meses não afastou a deficiência. Quem ganha: a autora e, como argumento, outras famílias em situação parecida. É acórdão de Turma em caso concreto, não vinculante, e a matéria não informa se ainda cabe recurso. Processo 5269900-44.2026.4.03.9999.",
+  "source": "ConJur",
+  "source_type": "Jurídico",
+  "url": "https://conjur.com.br/2026-dez-04/autista-nivel-1-pode-receber-bpc-mesmo-tendo-capacidade-laboral/",
+  "confirmar": "Matéria do ConJur de 04/12/2026 (lida). Antes de publicar, conferir o acórdão do processo 5269900-44.2026.4.03.9999 na consulta processual do TRF3 (trf3.jus.br) e a tese do Tema 376 no site da TNU (cjf.jus.br). Não apresentar como regra geral: é decisão de um caso, sujeita a recurso.",
+  "theme": "BPC/LOAS",
+  "outlets": [
+   "ConJur"
+  ],
+  "urgent": "não",
+  "hook1": "A perícia disse que seu filho autista pode trabalhar e o BPC foi negado? Veja o que o TRF3 decidiu.",
+  "hook2": "Autismo nível 1 dá direito ao BPC? Um tribunal federal acaba de dizer que pode dar.",
+  "formato": "Reels/TikTok",
+  "gancho": "Um tribunal federal garantiu o BPC a uma mulher com autismo nível 1, mesmo com a perícia dizendo que ela podia trabalhar.",
+  "desenvolvimento": "1) Para o BPC, a lei não exige incapacidade para o trabalho: exige um impedimento de longo prazo que, com as barreiras do dia a dia, dificulta a participação na sociedade, e a renda familiar baixa. 2) No autismo, a avaliação deve olhar a vida real da pessoa (tratamento, remédios, apoio da família), não só o laudo médico. 3) Se o BPC foi negado só por 'capacidade laboral', guarde laudos, receitas, comprovantes de acompanhamento e confira se o CadÚnico está atualizado.",
+  "cta": "Salve e compartilhe com famílias de pessoas autistas. Cada caso é analisado de forma individual; se tiver dúvida sobre o seu, busque orientação de um profissional de confiança."
  }
 ]

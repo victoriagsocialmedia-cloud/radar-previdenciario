@@ -2565,5 +2565,37 @@
   "gancho": "Um tribunal federal garantiu o BPC a uma mulher com autismo nível 1, mesmo com a perícia dizendo que ela podia trabalhar.",
   "desenvolvimento": "1) Para o BPC, a lei não exige incapacidade para o trabalho: exige um impedimento de longo prazo que, com as barreiras do dia a dia, dificulta a participação na sociedade, e a renda familiar baixa. 2) No autismo, a avaliação deve olhar a vida real da pessoa (tratamento, remédios, apoio da família), não só o laudo médico. 3) Se o BPC foi negado só por 'capacidade laboral', guarde laudos, receitas, comprovantes de acompanhamento e confira se o CadÚnico está atualizado.",
   "cta": "Salve e compartilhe com famílias de pessoas autistas. Cada caso é analisado de forma individual; se tiver dúvida sobre o seu, busque orientação de um profissional de confiança."
+ },
+ {
+  "id": "n93",
+  "date": "2026-12-04",
+  "title": "Justiça Federal no PR garante auxílio-reclusão a bebê mesmo após a mãe passar para prisão domiciliar",
+  "subtema": "Auxílio-reclusão: prisão domiciliar com monitoramento não encerra o direito dos dependentes; segurada desempregada na prisão e período de graça",
+  "beneficio": "Outros assuntos",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "Concessão e Revisão de Benefício Previdenciário"
+  ],
+  "oportunidade": 1,
+  "publico": "Famílias de baixa renda com pai ou mãe preso (inclusive em prisão domiciliar) que tiveram o auxílio-reclusão negado ou nem sabiam que podiam pedir.",
+  "pq_vender": "Muitas famílias acham que a prisão domiciliar ou o desemprego na data da prisão tiram o direito ao auxílio-reclusão; a decisão mostra que não é bem assim e leva a famílias a buscar orientação sobre o pedido negado.",
+  "o_que": "A 2ª Vara Federal de Londrina (Justiça Federal do Paraná) reverteu a negativa do INSS e reconheceu o direito de uma bebê de Arapongas (PR) ao auxílio-reclusão. A mãe, segurada do INSS, está presa desde 2015; depois do parto, em dezembro de 2024, passou a cumprir a pena em casa, com tornozeleira, podendo sair só para consultas e exames. O juiz entendeu que a prisão domiciliar não acabou com a restrição de liberdade nem foi progressão de regime, então não impede o benefício, que é pago ao dependente, e não ao preso. Também considerou que a mãe ainda tinha qualidade de segurada em 2015 (estava no período de graça, com último registro em outubro de 2014) e, como estava desempregada quando foi presa, aplicou o entendimento do STJ de que, nesse caso, a baixa renda é avaliada pela ausência de salário. Quem ganha: a criança. É sentença de primeiro grau em um caso concreto, não vinculante e sujeita a recurso do INSS; a matéria não informa número do processo, valor nem data de início do benefício.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/bebe-recebera-auxilio-reclusao-mesmo-com-mae-em-prisao-domiciliar/",
+  "confirmar": "Matéria do Previdenciarista de 04/12/2026 (lida), que cita como fonte o Núcleo de Comunicação Social da JFPR, sem link nem número de processo. Antes de publicar, localizar a notícia original no site da Justiça Federal do Paraná (jfpr.jus.br) e, se possível, o número do processo. Bem Paraná e D'PontaNews também noticiaram (achados na busca, não lidos). Não apresentar como regra geral: é sentença de primeiro grau, sujeita a recurso.",
+  "theme": "Jurisprudência",
+  "outlets": [
+   "Previdenciarista",
+   "Bem Paraná",
+   "D'PontaNews"
+  ],
+  "urgent": "não",
+  "hook1": "Prisão domiciliar tira o auxílio-reclusão da família? A Justiça disse que não.",
+  "hook2": "A mãe estava desempregada quando foi presa. Mesmo assim, a filha ganhou o auxílio-reclusão.",
+  "formato": "Carrossel no Instagram",
+  "gancho": "A Justiça Federal garantiu o auxílio-reclusão a uma bebê, mesmo com a mãe cumprindo pena em casa.",
+  "desenvolvimento": "1) O auxílio-reclusão é pago aos dependentes do segurado preso, não ao preso. 2) Nesse caso, o juiz entendeu que a prisão domiciliar com tornozeleira continua sendo restrição de liberdade e não impede o benefício. 3) Quem estava desempregado na data da prisão pode manter a qualidade de segurado pelo período de graça; confira a carteira de trabalho, o CNIS e a certidão de prisão.",
+  "cta": "Salve e compartilhe com quem possa precisar. Cada caso é analisado individualmente; se tiver dúvida sobre o seu, procure orientação de um profissional de confiança."
  }
 ]

@@ -2597,5 +2597,36 @@
   "gancho": "A Justiça Federal garantiu o auxílio-reclusão a uma bebê, mesmo com a mãe cumprindo pena em casa.",
   "desenvolvimento": "1) O auxílio-reclusão é pago aos dependentes do segurado preso, não ao preso. 2) Nesse caso, o juiz entendeu que a prisão domiciliar com tornozeleira continua sendo restrição de liberdade e não impede o benefício. 3) Quem estava desempregado na data da prisão pode manter a qualidade de segurado pelo período de graça; confira a carteira de trabalho, o CNIS e a certidão de prisão.",
   "cta": "Salve e compartilhe com quem possa precisar. Cada caso é analisado individualmente; se tiver dúvida sobre o seu, procure orientação de um profissional de confiança."
+ },
+ {
+  "id": "n94",
+  "date": "2026-12-07",
+  "title": "TRF6 mantém pensão por morte a filhos de trabalhador rural indígena sem RG: certidão da Funai e testemunhas provaram a atividade",
+  "subtema": "Pensão por morte de segurado especial: prova da atividade rural sem documento de identidade, requerimento prévio (Tema 350 do STF) e atrasados desde a DER",
+  "beneficio": "Pensão por Morte",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "Pensão por Morte",
+   "Aposentadoria por Idade - Segurado Especial"
+  ],
+  "oportunidade": 2,
+  "publico": "Filhos, viúvas e viúvos de trabalhadores rurais (inclusive indígenas e agricultores familiares) que morreram sem documentos em dia e tiveram a pensão negada ou nem pediram.",
+  "pq_vender": "Famílias do campo costumam desistir da pensão por falta de documento do falecido; a decisão mostra que certidão de entidade e testemunhas podem comprovar a atividade rural e leva essas famílias a buscar análise do caso.",
+  "o_que": "A 1ª Turma do TRF6, por unanimidade, negou o recurso do INSS e manteve a pensão por morte a dois filhos menores de um trabalhador rural indígena do povo Xacriabá (MG), segurado especial, que morreu em 05/03/2015 sem carteira de identidade nem carteira de trabalho. A atividade rural foi provada por certidão de exercício de atividade rural emitida pela Funai em 2017 e por testemunhas. O INSS alegou que, sem o RG do pai, o pedido administrativo nem pôde ser analisado; a Turma entendeu que o pedido feito ao INSS em 01/11/2017 vale como requerimento prévio (Tema 350 do STF) e manteve o pagamento desde essa data, e não só a partir da audiência, como o INSS queria. Quem ganha: os filhos. É decisão de Turma em caso concreto (processo 1015453-91.2021.4.01.9999/MG, vindo da comarca de Manga/MG), não vinculante; a matéria não informa se ainda cabe recurso nem o valor do benefício.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/filhos-de-indigena-sem-rg-ganham-pensao-por-morte-com-certidao/",
+  "confirmar": "Matéria do Previdenciarista de 07/12/2026 (lida), que cita nota do TRF6 (portal.trf6.jus.br, não aberta). Antes de publicar, conferir a notícia oficial do TRF6 e o acórdão pelo número 1015453-91.2021.4.01.9999/MG (a numeração com '4.01' é do TRF1; confirmar no TRF6 se o processo foi redistribuído). Não apresentar como regra geral nem citar prazos de 90/180 dias como parte da decisão: eles vêm do texto explicativo do blog (art. 74 da Lei 8.213/91).",
+  "theme": "Pensão por morte",
+  "outlets": [
+   "Previdenciarista"
+  ],
+  "urgent": "não",
+  "hook1": "Seu pai trabalhava na roça e morreu sem documento? A pensão pode não estar perdida.",
+  "hook2": "O INSS negou a pensão porque o pai não tinha RG. A Justiça mandou pagar desde o pedido.",
+  "formato": "Reels/TikTok",
+  "gancho": "Um trabalhador rural morreu sem RG e sem carteira de trabalho, e mesmo assim os filhos garantiram a pensão por morte.",
+  "desenvolvimento": "1) Nesse caso, a atividade rural foi provada com uma certidão da Funai e com testemunhas, mesmo sem documentos pessoais do falecido. 2) O tribunal entendeu que o pedido feito no INSS já contava, e os atrasados foram mantidos desde a data desse pedido. 3) Se você é dependente de trabalhador rural, reúna o que existir: declarações de entidades, documentos da terra, registros de sindicato e nomes de testemunhas, e faça o pedido no INSS o quanto antes.",
+  "cta": "Salve e compartilhe com quem vive no campo. Cada caso é analisado individualmente; se tiver dúvida sobre o seu, procure orientação de um profissional de confiança."
  }
 ]

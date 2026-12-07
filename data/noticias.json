@@ -2628,5 +2628,37 @@
   "gancho": "Um trabalhador rural morreu sem RG e sem carteira de trabalho, e mesmo assim os filhos garantiram a pensão por morte.",
   "desenvolvimento": "1) Nesse caso, a atividade rural foi provada com uma certidão da Funai e com testemunhas, mesmo sem documentos pessoais do falecido. 2) O tribunal entendeu que o pedido feito no INSS já contava, e os atrasados foram mantidos desde a data desse pedido. 3) Se você é dependente de trabalhador rural, reúna o que existir: declarações de entidades, documentos da terra, registros de sindicato e nomes de testemunhas, e faça o pedido no INSS o quanto antes.",
   "cta": "Salve e compartilhe com quem vive no campo. Cada caso é analisado individualmente; se tiver dúvida sobre o seu, procure orientação de um profissional de confiança."
+ },
+ {
+  "id": "n95",
+  "date": "2026-12-07",
+  "title": "TST: mesmo com culpa exclusiva do trabalhador no acidente, quem ficou afastado com auxílio-doença acidentário tem estabilidade de 12 meses",
+  "subtema": "Estabilidade acidentária depende de requisitos previdenciários objetivos (afastamento superior a 15 dias e auxílio-doença acidentário), não da culpa pelo acidente",
+  "beneficio": "Benefício por Incapacidade",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Auxílio por Incapacidade Temporária",
+   "Concessão e Revisão de Benefício Previdenciário"
+  ],
+  "oportunidade": 2,
+  "publico": "Trabalhadores com carteira assinada que se acidentaram no trabalho, foram afastados pelo INSS por mais de 15 dias e foram demitidos ou temem ser demitidos na volta.",
+  "pq_vender": "A decisão mostra que a espécie do benefício no INSS (acidentário ou comum) pesa na proteção do emprego, o que leva o trabalhador afastado a conferir se o auxílio foi concedido corretamente e a buscar orientação previdenciária sobre a conversão.",
+  "o_que": "A 6ª Turma do TST, por unanimidade, manteve a reintegração de um operador eletromecânico de uma empresa de envasamento em Garanhuns (PE) que torceu o tornozelo no local e no horário de trabalho. A empresa emitiu a CAT, ele ficou afastado mais de 15 dias recebendo auxílio-doença acidentário do INSS e foi dispensado durante o afastamento. A empresa alegou culpa exclusiva do empregado (ele teria se balançado no corrimão da escada). As instâncias negaram danos morais e materiais por causa dessa culpa, mas reconheceram a estabilidade de 12 meses. O TST entendeu que a estabilidade tem natureza previdenciária e depende só dos requisitos objetivos da Lei 8.213/1991 (afastamento superior a 15 dias e auxílio-doença acidentário, Súmula 378 do TST); a culpa só importa para a indenização. Quem ganha: o trabalhador acidentado afastado pelo INSS. É decisão de Turma em caso concreto (RR 0001008-96.2024.5.06.0351), não vinculante; a matéria não informa se ainda cabe recurso. É tema da Justiça do Trabalho; a ligação previdenciária está na espécie do benefício concedido pelo INSS.",
+  "source": "ConJur",
+  "source_type": "Jurídico",
+  "url": "https://conjur.com.br/2026-dez-07/culpa-exclusiva-por-acidente-de-trabalho-nao-afasta-estabilidade/",
+  "confirmar": "Matéria da ConJur de 07/12/2026 (lida), com informações da assessoria de imprensa do TST. Antes de publicar, conferir a notícia no portal tst.jus.br e o acórdão pelo número RR 0001008-96.2024.5.06.0351 (não abertos aqui). A matéria não informa se cabe recurso. Como envolve Direito do Trabalho, validar com o time jurídico se o escritório atua na parte trabalhista antes de usar como captação; no conteúdo, focar na parte previdenciária (espécie do benefício acidentário).",
+  "theme": "Benefícios por incapacidade",
+  "outlets": [
+   "ConJur",
+   "Âmbito Jurídico"
+  ],
+  "urgent": "não",
+  "hook1": "Se machucou no trabalho por descuido seu? Você pode ter estabilidade no emprego mesmo assim.",
+  "hook2": "A empresa disse que a culpa do acidente foi dele. O TST manteve a estabilidade.",
+  "formato": "Reels/TikTok",
+  "gancho": "Ele se machucou no trabalho e a empresa disse que a culpa era só dele. Mesmo assim, o TST manteve a estabilidade no emprego.",
+  "desenvolvimento": "1) Nesse caso, o que contou para a estabilidade foi ter ficado afastado mais de 15 dias com auxílio-doença acidentário do INSS, e não de quem foi a culpa. 2) Por isso, confira no Meu INSS se o seu auxílio saiu como acidentário ou como comum: a espécie do benefício faz diferença. 3) Guarde a CAT, os atestados e os laudos do acidente; eles ajudam a comprovar a ligação com o trabalho.",
+  "cta": "Salve e compartilhe com quem está afastado pelo INSS depois de um acidente. Cada caso é analisado individualmente; se tiver dúvida sobre o seu benefício, procure orientação de um profissional de confiança."
  }
 ]

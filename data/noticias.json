@@ -2556,7 +2556,8 @@
   "confirmar": "Matéria do ConJur de 04/12/2026 (lida). Antes de publicar, conferir o acórdão do processo 5269900-44.2026.4.03.9999 na consulta processual do TRF3 (trf3.jus.br) e a tese do Tema 376 no site da TNU (cjf.jus.br). Não apresentar como regra geral: é decisão de um caso, sujeita a recurso.",
   "theme": "BPC/LOAS",
   "outlets": [
-   "ConJur"
+   "ConJur",
+   "Previdenciarista"
   ],
   "urgent": "não",
   "hook1": "A perícia disse que seu filho autista pode trabalhar e o BPC foi negado? Veja o que o TRF3 decidiu.",
@@ -2712,7 +2713,7 @@
   "source_type": "Entidade",
   "url": "https://www.ibdp.org.br/2026/12/07/recolhimento-de-contribuicao-previdenciaria-apos-a-morte-do-segurado-nao-impede-concessao-de-pensao-ao-dependente/",
   "confirmar": "Lido no IBDP (07/12/2026), que credita a notícia ao TRF1 (data original 16/03/2026). A página do TRF1 (trf1.jus.br/trf1/noticias/recolhimento-de-contribuicao-previdenciaria-apos-a-morte-do-segurado-nao-impede-concessao-de-pensao-ao-dependente) não abriu nesta rodada: conferir nela e no PJe do TRF1 (processo 1001362-70.2019.4.01.3304) antes de publicar. Atualização 08/12/2026: a ConJur também noticiou o caso (conjur.com.br/2026-dez-08/contribuicao-apos-morte-do-segurado-nao-afasta-pensao-ao-dependente), com os mesmos dados do processo.",
-  "outlets": 2,
+  "outlets": 3,
   "hook1": "O INSS negou a pensão dizendo que ele não era mais segurado. A carteira de trabalho provou o contrário.",
   "hook2": "Se o patrão não pagou o INSS, a família perde a pensão? A Justiça respondeu.",
   "formato": "Carrossel no Instagram",
@@ -2779,5 +2780,34 @@
   "gancho": "Quase 40 anos de contribuição, aposentadoria negada, e o motivo era um benefício que ele nem recebia mais.",
   "desenvolvimento": "1) Leia o motivo da negativa na carta do INSS: se fala em 'recebimento de outro benefício', confira no Meu INSS se ele está ativo ou cessado. 2) Tempo especial já reconhecido na Justiça ou pelo INSS continua valendo em um novo pedido. 3) Contra a negativa cabe recurso ao CRPS em 30 dias, e no caso noticiado a aposentadoria saiu com pagamento desde a data do pedido.",
   "cta": "Salve e compartilhe com quem teve a aposentadoria negada. Se recebeu uma negativa, guarde a carta do INSS e busque orientação para entender o motivo antes de o prazo de recurso acabar."
+ },
+ {
+  "id": "n100",
+  "date": "2026-12-08",
+  "title": "Mãe artesã morreu em 2013 e o INSS negou a pensão: Justiça corrige o tipo de contribuição e garante ao filho com paralisia cerebral pensão por morte com atrasados desde 2013",
+  "subtema": "Contribuição registrada como 'facultativa' quando era de contribuinte individual (artesã); prescrição não corre contra dependente incapaz",
+  "beneficio": "Pensão por Morte",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "Pensão por Morte",
+   "Ajuste de CNIS"
+  ],
+  "oportunidade": 2,
+  "publico": "Famílias que tiveram pensão por morte negada por 'perda da qualidade de segurado', principalmente quando o falecido pagava o INSS por conta própria, e dependentes com deficiência grave que nunca pediram ou tiveram o pedido negado há anos.",
+  "pq_vender": "Mostra que um erro no código ou na categoria da contribuição no CNIS pode derrubar uma pensão, e que para dependente incapaz os atrasados podem voltar muitos anos, o que leva famílias com pensão negada a buscar a revisão do caso.",
+  "o_que": "Segundo o Previdenciarista (08/12/2026), a 2ª Vara Federal de Carazinho (RS), juíza Ivanise Nunes Pereira, mandou o INSS pagar pensão por morte, desde julho de 2013, ao filho de uma artesã (crochê, tricô, chinelos) que morreu naquele mês. O INSS tinha negado porque as últimas contribuições, de 2012, estavam registradas como de segurada facultativa, cujo período de graça é de só 6 meses, e por isso ela já não seria segurada na data da morte. A Justiça reconheceu, com base em quatro testemunhas e numa perícia do próprio INSS de fevereiro de 2013 em que ela declarou o trabalho artesanal, que ela era contribuinte individual, e mandou corrigir as guias de outubro e novembro de 2012 (o 'do lar' na certidão de óbito não foi decisivo). O filho tem paralisia cerebral espástica, não fala e depende de cuidado contínuo; como a prescrição de 5 anos não corre contra quem não tem capacidade civil, o pedido feito ao INSS só em maio de 2023 não impediu o pagamento dos atrasados desde 2013, com correção. Quem ganha: dependentes incapazes e famílias de quem contribuía por conta própria com a categoria errada. Atenção: é sentença de primeira instância, num caso concreto, sujeita a recurso ao TRF4; a matéria não informa o número do processo nem se houve recurso.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/justica-garante-pensao-desde-2013-a-filho-com-paralisia-cerebral/",
+  "confirmar": "Lido apenas no Previdenciarista (08/12/2026), que não traz o número do processo. Antes de publicar, procurar a notícia ou a sentença na Justiça Federal do RS (jfrs.jus.br / eproc da 2ª Vara Federal de Carazinho) e conferir a regra do período de graça do facultativo (6 meses, art. 15, VI, da Lei 8.213/1991) no gov.br/inss. Não apresentar como regra geral: é sentença de primeiro grau, recorrível.",
+  "theme": "Pensão por morte",
+  "outlets": 1,
+  "urgent": "não",
+  "hook1": "A mãe morreu em 2013, o INSS negou a pensão e o filho com paralisia cerebral ficou sem nada por 10 anos. A Justiça mandou pagar tudo desde 2013.",
+  "hook2": "A pensão foi negada porque o falecido 'não era mais segurado'? Confira como as contribuições dele estão registradas no CNIS.",
+  "formato": "Reels/TikTok",
+  "gancho": "Dez anos depois da morte da mãe, o filho com deficiência conseguiu a pensão, e com os atrasados desde 2013.",
+  "desenvolvimento": "1) O INSS negou porque as contribuições estavam como 'facultativa', que perde a qualidade de segurado em 6 meses; mas ela trabalhava como artesã e era contribuinte individual. 2) Testemunhas e documentos provaram o trabalho, e a Justiça mandou corrigir o registro das contribuições. 3) Para dependente incapaz, o prazo de 5 anos de atrasados não corre; mas atenção: é sentença de primeira instância e cada caso precisa ser analisado.",
+  "cta": "Salve este vídeo e compartilhe com quem teve uma pensão negada. Se for o seu caso, confira o CNIS de quem faleceu e busque orientação de um advogado previdenciarista de confiança."
  }
 ]

@@ -2719,5 +2719,35 @@
   "gancho": "O patrão só pagou o INSS depois que o trabalhador morreu. O INSS negou a pensão ao filho. O tribunal mandou pagar.",
   "desenvolvimento": "1) Quem é empregado não perde direitos porque o empregador atrasou ou deixou de recolher o INSS. 2) Carteira de trabalho, recibos e rescisão podem provar o vínculo mesmo quando o CNIS está incompleto. 3) Se a pensão foi negada por 'perda da qualidade de segurado', vale conferir os últimos empregos do falecido antes de desistir.",
   "cta": "Compartilhe com quem teve a pensão negada. Guarde os documentos de trabalho da família e, em caso de negativa, busque orientação para entender o seu caso."
+ },
+ {
+  "id": "n98",
+  "date": "2026-12-08",
+  "title": "Faltavam 3 dias para a aposentadoria: Justiça manda INSS contar os 20 dias de contribuição antes do auxílio-doença que ele tinha descartado",
+  "subtema": "INSS não pode jogar fora o mês inteiro de contribuição só porque o auxílio-doença começou no meio do mês; os dias anteriores também reduzem o pedágio da regra de transição",
+  "beneficio": "Planejamento Previdenciário",
+  "theme": "Aposentadoria e transição",
+  "servico": "Aposentadorias e planejamento",
+  "servicos_site": [
+   "Aposentadoria por Tempo de Contribuição",
+   "Ajuste de CNIS",
+   "Planejamento Previdenciário"
+  ],
+  "oportunidade": 2,
+  "urgent": "não",
+  "publico": "Quem contribui como facultativo ou autônomo, já recebeu auxílio-doença e está perto de se aposentar por uma regra de transição, mas o INSS diz que falta pouco tempo.",
+  "pq_vender": "Mostra que poucos dias descartados pelo INSS podem decidir se a pessoa se aposenta ou não, o que leva segurados com pedido negado 'por pouco' a pedir conferência do CNIS e da contagem de tempo.",
+  "o_que": "Sentença da juíza Marília Gurgel Rocha de Paiva, da 9ª Vara Federal Cível do Amazonas (MS 1046546-26.2026.4.01.3200), noticiada pela ConJur em 08/12/2026. Uma segurada facultativa começou a receber auxílio-doença em 21/02/2019, e o INSS descartou toda a contribuição de fevereiro de 2019 por 'concomitância' com o benefício. Com isso, faltavam três dias para a aposentadoria por tempo de contribuição pela regra do pedágio (EC 103/2019). A juíza mandou o INSS contar os dias de 01/02 a 20/02/2019, anteriores ao benefício: o tempo anterior à Reforma (13/11/2019) também diminuiu o pedágio, e a segurada passou a ter direito à aposentadoria. Para a juíza, a concomitância parcial não justifica, sozinha, descartar os dias anteriores, e instrução normativa não pode criar restrição sem base legal. Quem ganha: segurados facultativos em situação parecida. Atenção: é sentença de primeiro grau em caso concreto, não vinculante; a matéria não diz se o INSS recorreu (em regra cabe recurso ao TRF1).",
+  "source": "ConJur",
+  "source_type": "Jurídico",
+  "url": "https://conjur.com.br/2026-dez-08/inss-nao-pode-descartar-mes-inteiro-de-contribuicao-por-auxilio-doenca-em-parte-do-periodo/",
+  "confirmar": "Lido na ConJur (08/12/2026). A matéria traz a íntegra da sentença em PDF no próprio site da ConJur, mas não houve notícia oficial do TRF1/SJAM. Conferir no PJe da Justiça Federal do Amazonas (processo 1046546-26.2026.4.01.3200) a data da sentença e se houve recurso antes de publicar.",
+  "outlets": 1,
+  "hook1": "O INSS disse que faltavam 3 dias para ela se aposentar. Os dias estavam lá, mas foram descartados.",
+  "hook2": "Recebeu auxílio-doença no meio do mês? O INSS pode ter apagado esse mês inteiro da sua contagem.",
+  "formato": "Reels/TikTok",
+  "gancho": "Faltavam só 3 dias para a aposentadoria, e o INSS tinha jogado fora 20 dias de contribuição dela.",
+  "desenvolvimento": "1) Quando o auxílio-doença começa no meio do mês, os dias anteriores em que você contribuiu podem contar como tempo. 2) Nas regras de transição, cada dia antes de 13/11/2019 pode reduzir o pedágio. 3) Se o INSS negou a aposentadoria dizendo que falta pouco tempo, confira no CNIS os meses em que você começou ou terminou um benefício.",
+  "cta": "Salve este vídeo e mande para quem ouviu do INSS que 'falta pouco'. Antes de desistir ou de contribuir mais, busque orientação para conferir a sua contagem de tempo."
  }
 ]

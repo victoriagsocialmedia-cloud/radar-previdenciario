@@ -2841,5 +2841,35 @@
   "gancho": "Teve benefício negado pelo INSS? Uma proposta nova no Senado quer mudar o caminho até a Justiça. Calma: ainda não é lei.",
   "desenvolvimento": "1) A PEC prevê que, antes de ir à Justiça, o segurado passe por todo o processo no INSS, com duas instâncias de recurso, e que perícias judiciais sigam os critérios do INSS. 2) No BPC, a renda da família só poderia ter os descontos previstos em lei, e os atrasados contariam da data do pedido. 3) Hoje nada mudou: a proposta precisa de votação em dois turnos na Câmara e no Senado. Por isso, já vale entregar toda a documentação no pedido e acompanhar os prazos de recurso.",
   "cta": "Salve e compartilhe com quem tem BPC ou auxílio negado. Ficou com dúvida sobre o seu caso? Comente aqui ou procure orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n102",
+  "date": "2026-12-07",
+  "title": "Achou a carteira de trabalho depois de perder a ação: TRF3 reabre o caso e concede aposentadoria por idade híbrida a trabalhadora rural",
+  "subtema": "Ação rescisória com prova nova (art. 966, VII, do CPC): CTPS com vínculo urbano de cozinheira, encontrada após o trânsito em julgado, permitiu somar tempo rural e urbano",
+  "beneficio": "Outros assuntos",
+  "theme": "Jurisprudência",
+  "servico": "Aposentadorias e planejamento",
+  "servicos_site": [
+   "Aposentadoria por Idade - Segurado Especial",
+   "Aposentadoria por Idade - Urbana",
+   "Ajuste de CNIS"
+  ],
+  "oportunidade": 2,
+  "publico": "Trabalhadoras e trabalhadores rurais que também tiveram empregos urbanos curtos (muitas vezes sem saber que eram registrados) e quem já perdeu ação de aposentadoria por falta de prova.",
+  "pq_vender": "Mostra que documento antigo esquecido (carteira de trabalho, registro de emprego) pode completar o tempo que faltava, o que leva o público a revisar a própria documentação e o CNIS com orientação profissional.",
+  "o_que": "Segundo o IBDP (07/12/2026), com informações da Assessoria de Comunicação do TRF3, a 3ª Seção do Tribunal Regional Federal da 3ª Região (SP e MS) julgou procedente, por unanimidade, uma ação rescisória (processo 5014394-91.2026.4.03.0000, relatora desembargadora federal Gabriela Araujo) e concedeu aposentadoria por idade híbrida a uma trabalhadora rural. A primeira ação tinha sido julgada improcedente porque ela não conseguiu provar o trabalho urbano: achava que o emprego curto em um pequeno comércio tinha sido informal. Depois que o processo terminou (trânsito em julgado), ela encontrou a carteira de trabalho com o registro como cozinheira. O tribunal aceitou a carteira como prova nova (art. 966, VII, do CPC), entendeu que não houve descuido dela e considerou a CTPS prova válida do vínculo, mesmo sem o registro aparecer nos sistemas do INSS; o voto citou os protocolos do CNJ de julgamento com perspectiva de gênero e racial. Quem ganha: quem soma tempo rural e urbano e tem documento que não foi usado na primeira ação. Atenção: é decisão de um caso concreto (não vinculante); a ação rescisória tem prazo, em regra de 2 anos do trânsito em julgado (no caso de prova nova, o CPC conta do momento em que ela é descoberta, limitado a 5 anos), e a matéria não informa a data de início do benefício nem se o INSS vai recorrer.",
+  "source": "IBDP (com informações do TRF3)",
+  "source_type": "Entidade",
+  "url": "https://www.ibdp.org.br/2026/12/07/trf3-concede-aposentadoria-por-idade-a-trabalhadora-rural-que-localizou-a-ctps-apos-o-transito-em-julgado/",
+  "confirmar": "Lido no IBDP, que credita a Assessoria de Comunicação do TRF3 e aponta a notícia oficial em web.trf3.jus.br/noticias (notícia 448360), que não abriu na leitura automática. COAD também publicou, mas não abriu. Antes de publicar, conferir a notícia oficial do TRF3 e o acórdão da AR 5014394-91.2026.4.03.0000 (prazo da rescisória, data de início do benefício e eventual recurso).",
+  "outlets": 2,
+  "urgent": "não",
+  "hook1": "Perdeu a ação da aposentadoria e depois achou a carteira de trabalho? Isso pode mudar tudo.",
+  "hook2": "Aquele emprego curto que você achava que era 'sem carteira' pode completar sua aposentadoria.",
+  "formato": "Reels/TikTok",
+  "gancho": "Ela perdeu a ação da aposentadoria. Depois, achou a carteira de trabalho na gaveta, e a Justiça reabriu o caso.",
+  "desenvolvimento": "1) A trabalhadora rural tinha um emprego urbano curto que achava ser informal; sem prova, perdeu a ação. 2) Depois achou a carteira assinada, e o TRF3 aceitou o documento como prova nova e concedeu a aposentadoria por idade híbrida, que soma tempo rural e urbano. 3) Confira seu extrato do CNIS e procure carteiras antigas, holerites e contratos: vínculo que não aparece no INSS pode ser comprovado, e reabrir uma ação tem prazo.",
+  "cta": "Salve este vídeo e mande para quem trabalhou na roça e na cidade. Ficou com dúvida sobre o seu tempo de contribuição? Comente aqui ou busque a orientação de um advogado previdenciarista."
  }
 ]

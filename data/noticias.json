@@ -2900,5 +2900,36 @@
   "gancho": "O INSS dizia: seu filho já recebe benefício, então não depende de você. O STJ acabou de derrubar esse argumento.",
   "desenvolvimento": "1) O STJ decidiu (Tema 1.341) que filho maior inválido ou com deficiência não precisa provar que dependia dos pais para receber pensão por morte, mesmo que já receba aposentadoria ou outro benefício. 2) Continua sendo preciso que a invalidez tenha começado antes da morte do pai ou da mãe e que eles fossem segurados do INSS. 3) Se a pensão foi negada por 'falta de dependência', guarde a carta de indeferimento e os laudos médicos com datas: é o que mostra quando a incapacidade começou.",
   "cta": "Salve este vídeo e envie para quem cuida de um filho com deficiência. Ficou com dúvida sobre o seu caso? Comente aqui ou procure a orientação de um advogado previdenciarista."
+ },
+ {
+  "id": "n104",
+  "date": "2026-12-09",
+  "title": "Perícia do INSS em casa ou no hospital: nova portaria permite pedir perícia externa a quem tem dificuldade de locomoção, mesmo sem estar acamado ou internado",
+  "subtema": "Perícia médica externa (domiciliar ou hospitalar) criada pela Portaria DPMF/SRGPS/MPS nº 1.678/2026",
+  "beneficio": "Benefício por Incapacidade",
+  "theme": "Perícia e filas",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Auxílio por Incapacidade Temporária",
+   "Aposentadoria por Incapacidade Permanente",
+   "BPC - Deficiente",
+   "Auxílio-Acidente"
+  ],
+  "oportunidade": 3,
+  "publico": "Segurados e familiares de pessoas doentes, idosas ou com deficiência que têm perícia marcada ou benefício por incapacidade a pedir e não conseguem ir até a agência do INSS.",
+  "pq_vender": "Muita gente perde a perícia ou desiste do pedido por não conseguir se deslocar; a nova regra cria dúvida sobre como pedir, quais documentos juntar e o que fazer se o pedido for negado, que é o trabalho de orientação do escritório.",
+  "o_que": "O Ministério da Previdência publicou no Diário Oficial de 09/12/2026 a Portaria DPMF/SRGPS/MPS nº 1.678, de 26/11/2026, que cria a perícia médica externa, feita no domicílio do segurado ou no hospital. Ela vale desde a publicação. Pode pedir o próprio requerente do benefício ou o representante legal, com documentos que mostrem as condições de saúde e as limitações funcionais; no caso de hospital, é preciso informar o estabelecimento e comprovar a internação. Não é preciso estar acamado ou internado: um perito médico federal analisa a limitação, a dificuldade de locomoção, a acessibilidade do trajeto até a agência e outras circunstâncias que tornem o deslocamento difícil ou custoso. Se aprovado, a Divisão Regional da Perícia Médica agenda o atendimento externo; se negado, a decisão deve ser fundamentada e o segurado segue pela perícia comum. Quem ganha: quem tem dificuldade real de se deslocar. Atenção: a portaria não diz por qual canal pedir, nem prazos, nem lista os benefícios; um ato complementar ainda vai definir os procedimentos operacionais.",
+  "source": "Ministério da Previdência Social (gov.br/previdencia)",
+  "source_type": "Oficial",
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+  "confirmar": "Notícia oficial do Ministério da Previdência lida (09/12/2026). Texto da portaria lido na reprodução do ID Previdenciário; o PDF oficial e o DOU (09/12/2026) não foram abertos nesta rodada. Antes de publicar, conferir a portaria no in.gov.br e se já saiu o ato complementar com o canal de pedido (Meu INSS/135).",
+  "outlets": 5,
+  "urgent": "não",
+  "hook1": "Não consegue ir até o INSS para a perícia? Agora dá para pedir perícia em casa ou no hospital.",
+  "hook2": "Perícia do INSS em casa: não precisa estar acamado para pedir. Veja quem pode.",
+  "formato": "Reels/TikTok",
+  "gancho": "Seu pai, sua mãe ou você não consegue chegar até a agência do INSS para a perícia? Uma regra nova acabou de sair.",
+  "desenvolvimento": "1) Desde 09/12/2026, uma portaria do Ministério da Previdência permite pedir perícia médica em casa ou no hospital para quem tem dificuldade de locomoção, mesmo sem estar acamado ou internado. 2) Quem pede é o próprio segurado ou o representante legal, com laudos e documentos que mostrem a doença e as limitações; no hospital, comprovante da internação. 3) O perito analisa o caso; se negar, precisa explicar o motivo, e o atendimento segue pela perícia comum. O canal exato do pedido ainda vai ser regulamentado.",
+  "cta": "Salve este vídeo e mande para quem cuida de alguém com dificuldade de locomoção. Ficou com dúvida sobre como pedir no seu caso? Comente aqui ou procure orientação de um advogado previdenciarista."
  }
 ]

@@ -2236,7 +2236,7 @@
   "source_type": "Entidade",
   "url": "https://previdenciarista.com/blog/e-preciso-pedir-aposentadoria-em-vida-para-deixar-pensao-por-morte/",
   "confirmar": "Conferir o acórdão no portal da TNU/CJF (processo 1000015-60.2024.4.01.3907/BA) e o art. 102, § 2º, da Lei 8.213/1991. O artigo não linka a decisão e não informa o ano do julgamento de forma explícita (contexto indica 2026).",
-  "outlets": 1,
+  "outlets": 2,
   "urgent": "não",
   "hook1": "Pensão por morte negada porque ele perdeu a qualidade de segurado? Leia isto.",
   "hook2": "Ele nunca pediu aposentadoria em vida. A família ainda pode ter direito à pensão?",
@@ -2931,5 +2931,37 @@
   "gancho": "Seu pai, sua mãe ou você não consegue chegar até a agência do INSS para a perícia? Uma regra nova acabou de sair.",
   "desenvolvimento": "1) Desde 09/12/2026, uma portaria do Ministério da Previdência permite pedir perícia médica em casa ou no hospital para quem tem dificuldade de locomoção, mesmo sem estar acamado ou internado. 2) Quem pede é o próprio segurado ou o representante legal, com laudos e documentos que mostrem a doença e as limitações; no hospital, comprovante da internação. 3) O perito analisa o caso; se negar, precisa explicar o motivo, e o atendimento segue pela perícia comum. O canal exato do pedido ainda vai ser regulamentado.",
   "cta": "Salve este vídeo e mande para quem cuida de alguém com dificuldade de locomoção. Ficou com dúvida sobre como pedir no seu caso? Comente aqui ou procure orientação de um advogado previdenciarista."
+ },
+ {
+  "id": "n105",
+  "date": "2026-12-11",
+  "title": "PEC do ajuste fiscal avança: Senado aprova e Câmara passa o 1º turno; texto muda regras de ações e precatórios contra o INSS, mas ainda não está em vigor",
+  "subtema": "PEC 26/2026: atrasados contados da data do pedido no INSS, suspensão da ação para reanálise em 60 dias quando surgir documento novo, perícia judicial com critérios do INSS e possibilidade de rediscutir precatórios e RPVs já decididos",
+  "beneficio": "Outros assuntos",
+  "servico": "Revisões e descontos indevidos",
+  "servicos_site": [
+   "Concessão e Revisão de Benefício Previdenciário",
+   "BPC - Deficiente",
+   "BPC - Idoso",
+   "Auxílio por Incapacidade Temporária",
+   "Aposentadoria por Incapacidade Permanente"
+  ],
+  "oportunidade": 3,
+  "publico": "Quem tem ação contra o INSS em andamento ou precatório/RPV a receber, principalmente de BPC e benefícios por incapacidade, e quem teve pedido negado e pensa em ir à Justiça.",
+  "pq_vender": "A aprovação no Senado e o avanço na Câmara transformam a proposta em risco concreto para quem tem processo ou atrasados a receber, gerando dúvida imediata sobre o próprio caso e sobre a importância de levar toda a documentação já no pedido ao INSS.",
+  "o_que": "O Senado aprovou em 10/12/2026, em dois turnos (68 a 7 e 66 a 8), a PEC 26/2026, a PEC do ajuste fiscal, com substitutivo do relator Camilo Santana. Na noite de 10/12 a Câmara aprovou o texto-base em 1º turno (356 a 116, 3 abstenções); os destaques e o 2º turno estavam previstos para sexta, 11/12, e o texto só vai à promulgação se a Câmara mantiver a redação do Senado (se mudar, volta aos senadores). A Agência Câmara diz que a PEC 'muda regras de precatórios e de ações judiciais sobre benefícios como o BPC'. Segundo a Folhapress (A Gazeta e ICL Notícias), o texto aprovado no Senado prevê: 1) se o segurado apresentar na Justiça documento ou fato que o INSS não analisou, o processo é suspenso para reanálise administrativa em até 60 dias, e isso pode valer até para precatórios e RPVs já decididos; 2) os atrasados de benefícios previdenciários e assistenciais passam a contar da data do pedido ao INSS; 3) perícias e avaliações biopsicossociais judiciais devem seguir os critérios do INSS, e o juiz que discordar do laudo técnico precisa justificar, sob pena de o INSS rever e deixar de pagar os atrasados; 4) créditos maiores podem ir para câmara de conciliação com desconto mínimo; 5) na transição, a União pode abrir um 'incidente de conformidade' em até 30 dias da publicação e suspender o pagamento dos precatórios envolvidos. Quem perde, se promulgada: segurados com ação ou atrasados a receber, sobretudo no BPC (o IBDP estima cerca de 70% dos casos). O IBDP e a OAB criticam e apontam inconstitucionalidades, então é provável questionamento no STF. HOJE AINDA NÃO ESTÁ EM VIGOR: falta concluir a votação na Câmara e promulgar.",
+  "source": "Agência Senado",
+  "source_type": "Oficial",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara",
+  "confirmar": "Votação no Senado confirmada na Agência Senado e na Agência Brasil (10/12); 1º turno na Câmara confirmado na Agência Câmara (camara.leg.br/noticias/1328507). As regras sobre INSS, precatórios e RPVs vêm da Folhapress (A Gazeta/ICL) e não aparecem nas notas oficiais: conferir o texto aprovado na página da PEC 26/2026 no Senado (www25.senado.leg.br/web/atividade/materias/-/materia/176820) e o resultado do 2º turno e eventual promulgação na Câmara antes de publicar. Não apresentar como regra em vigor.",
+  "theme": "Legislativo",
+  "outlets": 6,
+  "urgent": "sim",
+  "hook1": "Tem ação contra o INSS ou precatório para receber? A PEC aprovada no Senado pode mexer com isso.",
+  "hook2": "Ganhou na Justiça e ainda não recebeu? Entenda o que a PEC do ajuste fiscal muda nos atrasados do INSS.",
+  "formato": "Reels/TikTok",
+  "gancho": "O Senado aprovou e a Câmara já votou o 1º turno: a PEC do ajuste fiscal mexe nas ações contra o INSS. Mas calma, ainda não está valendo.",
+  "desenvolvimento": "1) Pelo texto, documento novo apresentado só na Justiça pode suspender o processo para o INSS reanalisar em até 60 dias, inclusive em casos com precatório ou RPV. 2) Os atrasados passariam a contar da data do pedido no INSS, e a perícia judicial teria de seguir os critérios do INSS. 3) Ainda falta concluir a votação na Câmara e promulgar; por isso, vale conferir se seu pedido ao INSS tem toda a documentação e acompanhar a situação do seu processo.",
+  "cta": "Salve e compartilhe com quem tem processo contra o INSS. Ficou com dúvida sobre o seu caso? Comente aqui ou busque orientação de um advogado previdenciarista de confiança."
  }
 ]

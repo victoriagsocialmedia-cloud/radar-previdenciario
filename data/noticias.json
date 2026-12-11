@@ -3021,5 +3021,35 @@
   "gancho": "Mãe autônoma: pagar o carnê do INSS depois do parto não é prova de que você voltou a trabalhar.",
   "desenvolvimento": "1) Uma turma de uniformização dos juizados do Sul decidiu que contribuir durante o salário-maternidade não faz presumir que a mãe continuou trabalhando. 2) Para negar, o INSS precisa provar que ela de fato trabalhou no período. 3) Se o seu pedido foi negado com esse argumento, guarde a carta de indeferimento e confira o prazo para pedir de novo ou recorrer.",
   "cta": "Salve e compartilhe com uma mãe autônoma ou MEI. Teve o pedido negado e ficou com dúvida? Comente ou busque orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n108",
+  "date": "2026-12-10",
+  "title": "Mutirão do INSS neste fim de semana (12 e 13/12): 7.707 vagas de perícia médica e avaliação social, com mais oferta no RJ e no Nordeste",
+  "subtema": "Mutirão de perícia médica (6.286 vagas) e avaliação social do BPC (1.421 vagas) em agências de SP, MG, RJ, Norte e Nordeste",
+  "beneficio": "Benefício por Incapacidade",
+  "theme": "Perícia e filas",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Auxílio por Incapacidade Temporária",
+   "BPC - Deficiente",
+   "BPC - Idoso"
+  ],
+  "oportunidade": 2,
+  "publico": "Quem aguarda perícia do auxílio por incapacidade ou avaliação social do BPC nas agências listadas, sobretudo no Rio de Janeiro (São João de Meriti, Nova Iguaçu, Avenida Brasil), em Pernambuco, Ceará, Alagoas, Sergipe e Bahia.",
+  "pq_vender": "Gera dúvida imediata sobre como conseguir vaga e o que levar, abrindo espaço para orientação sobre a documentação médica e social do pedido.",
+  "o_que": "O INSS e o Ministério da Previdência abriram 7.707 vagas extras para sábado e domingo (12 e 13/12): 6.286 de perícia médica e 1.421 de avaliação social. Na perícia, as maiores ofertas são no Rio de Janeiro (1.869 vagas, com 648 em São João de Meriti e 354 em Nova Iguaçu), em Pernambuco (1.191, com 420 em Palmares e 396 em Recife-Encruzilhada), em Minas (648), no Ceará (580), em Alagoas (551, com 450 em Arapiraca) e em Sergipe (550, Aracaju). A avaliação social, usada no BPC da pessoa com deficiência, tem vagas em MG, RJ, SP (Limeira, Piracicaba, Cerquilho), em capitais do Norte (Macapá, Manaus, Porto Velho/Embratel, Santa Izabel/PA) e no Nordeste (SE, BA, PB, PE, MA, CE). Só é atendido quem agendar pelo Meu INSS ou pela Central 135. Nas agências só com perícia haverá assistentes sociais de apoio. A nota não informa critérios de prioridade, horários nem documentos.",
+  "source": "gov.br/inss",
+  "source_type": "Oficial",
+  "url": "https://www.gov.br/inss/pt-br/mutirao-de-atendimentos-do-inss-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13",
+  "confirmar": "Nota do gov.br/inss publicada em 10/12/2026 às 16h58 (atualizada às 17h10); a leitura automática pegou o resumo da página, não o texto integral. Conferir unidades, vagas e horários na própria nota, no Meu INSS ou na Central 135 antes de publicar.",
+  "outlets": 1,
+  "urgent": "sim",
+  "hook1": "Mutirão do INSS neste sábado e domingo: sua perícia pode sair antes?",
+  "hook2": "7,7 mil vagas extras de perícia e avaliação do BPC: a sua agência está na lista?",
+  "formato": "Reels/TikTok",
+  "gancho": "Neste fim de semana, 12 e 13 de dezembro, o INSS faz mutirão com 7,7 mil vagas de perícia e avaliação social. Veja se a sua agência está na lista.",
+  "desenvolvimento": "1) As vagas estão em agências específicas, com mais oferta no Rio de Janeiro, em Pernambuco, Ceará, Alagoas e Sergipe: confira a lista na nota do INSS. 2) Só é atendido quem agendar pelo Meu INSS ou pela Central 135, e as vagas são limitadas. 3) Leve laudos, exames e receitas atualizados (para a perícia) ou o CadÚnico em dia e documentos da família (para a avaliação do BPC).",
+  "cta": "Salve este vídeo e mande para quem está esperando perícia ou avaliação do BPC. Se tiver dúvida sobre o seu pedido, busque orientação de um profissional de confiança."
  }
 ]

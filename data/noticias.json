@@ -2891,8 +2891,8 @@
   "source": "Migalhas",
   "source_type": "Jurídico",
   "url": "https://www.migalhas.com.br/quentes/470216/stj-filho-invalido-nao-deve-provar-dependencia-para-pensao-por-morte",
-  "confirmar": "Lido no Migalhas (09/12/2026). Também publicado pelo ID Previdenciário (não aberto). A notícia oficial do STJ não foi localizada nesta rodada: antes de publicar, conferir a tese no portal do STJ (Temas Repetitivos, Tema 1.341, REsp 2.168.454) e se o acórdão já foi publicado.",
-  "outlets": 2,
+  "confirmar": "Lido no Migalhas (09/12/2026). Também publicado pelo ID Previdenciário (não aberto). A notícia oficial do STJ não foi localizada nesta rodada: antes de publicar, conferir a tese no portal do STJ (Temas Repetitivos, Tema 1.341, REsp 2.168.454) e se o acórdão já foi publicado. Também noticiado pelo Previdenciarista em 10/12/2026 (https://previdenciarista.com/blog/filho-aposentado-pode-receber-pensao-por-morte-dos-pais/).",
+  "outlets": 3,
   "urgent": "não",
   "hook1": "Seu filho inválido já recebe benefício do INSS? Ele ainda pode ter direito à pensão por morte.",
   "hook2": "O INSS negou a pensão porque o filho 'já tem renda'? O STJ acabou de mudar isso.",
@@ -3051,5 +3051,34 @@
   "gancho": "Neste fim de semana, 12 e 13 de dezembro, o INSS faz mutirão com 7,7 mil vagas de perícia e avaliação social. Veja se a sua agência está na lista.",
   "desenvolvimento": "1) As vagas estão em agências específicas, com mais oferta no Rio de Janeiro, em Pernambuco, Ceará, Alagoas e Sergipe: confira a lista na nota do INSS. 2) Só é atendido quem agendar pelo Meu INSS ou pela Central 135, e as vagas são limitadas. 3) Leve laudos, exames e receitas atualizados (para a perícia) ou o CadÚnico em dia e documentos da família (para a avaliação do BPC).",
   "cta": "Salve este vídeo e mande para quem está esperando perícia ou avaliação do BPC. Se tiver dúvida sobre o seu pedido, busque orientação de um profissional de confiança."
+ },
+ {
+  "id": "n109",
+  "date": "2026-12-09",
+  "title": "Renda do cuidador da família pode deixar de contar no cálculo do BPC: comissão do Senado aprova proposta (SUG 26/2026)",
+  "subtema": "Exclusão de até 1 salário mínimo do familiar cuidador na renda do BPC/LOAS (pessoa com deficiência e idoso 65+); ainda não é lei",
+  "beneficio": "BPC/LOAS",
+  "theme": "Legislativo",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "BPC - Deficiente",
+   "BPC - Idoso"
+  ],
+  "oportunidade": 2,
+  "publico": "Famílias em que alguém deixou de trabalhar fora, ou recebe pouco, para cuidar de pessoa com deficiência ou idoso de 65 anos ou mais que pede ou teve o BPC negado por renda.",
+  "pq_vender": "Muitas famílias perdem o BPC justamente porque o cuidador tem alguma renda; a proposta reacende a dúvida sobre como a renda familiar é calculada hoje e o que já pode ser descontado.",
+  "o_que": "Em 09/12/2026 a Comissão de Direitos Humanos (CDH) do Senado aprovou a Sugestão Legislativa 26/2026, ideia de um cidadão com mais de 20 mil apoios no e-Cidadania. Pelo texto, a renda de até 1 salário mínimo de um familiar do mesmo grupo que cuida, de forma habitual, de pessoa com deficiência ou de idoso de 65 anos ou mais deixaria de entrar no cálculo da renda familiar do BPC. O relator, senador Flávio Arns, reduziu o limite original (2 salários) e incluiu os cuidadores de idosos. Com a aprovação, a sugestão vira projeto de lei da comissão, que ainda precisa tramitar no Congresso, ser sancionado e regulamentado. Hoje NADA muda: a regra atual de renda do BPC continua valendo.",
+  "source": "Agência Senado",
+  "source_type": "Oficial",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/renda-de-cuidador-familiar-pode-deixar-de-contar-no-calculo-do-bpc",
+  "confirmar": "Agência Senado (09/12/2026, 18h02) e página da SUG 26/2026 no Senado (https://www25.senado.leg.br/web/atividade/materias/-/materia/175124), que registra o parecer aprovado na CDH em 09/12. O número do novo PL da comissão e o próximo destino ainda não constavam; conferir antes de publicar. Repercussão em 11/12 no Previdenciarista.",
+  "outlets": 3,
+  "urgent": "não",
+  "hook1": "Você cuida de um familiar com deficiência e o BPC foi negado por causa do seu salário?",
+  "hook2": "O salário de quem cuida pode deixar de contar no BPC. Já vale?",
+  "formato": "Reels/TikTok",
+  "gancho": "Quem cuida de um familiar com deficiência ou idoso muitas vezes vê o BPC ser negado por causa da própria renda. O Senado deu um primeiro passo para mudar isso.",
+  "desenvolvimento": "1) Uma comissão do Senado aprovou proposta para tirar do cálculo do BPC até 1 salário mínimo da renda do familiar cuidador. 2) Ainda não é lei: o projeto precisa passar pelo Congresso, ser sancionado e regulamentado; até lá, vale a regra atual. 3) Enquanto isso, confira se o CadÚnico está atualizado e se a renda da família foi calculada corretamente, porque alguns benefícios já não entram na conta hoje.",
+  "cta": "Salve e compartilhe com quem cuida de alguém em casa. Comente 'cuidador' se quiser que a gente acompanhe esse projeto, e em caso de dúvida sobre o seu BPC busque orientação de um profissional de confiança."
  }
 ]

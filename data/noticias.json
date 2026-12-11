@@ -2963,5 +2963,63 @@
   "gancho": "O Senado aprovou e a Câmara já votou o 1º turno: a PEC do ajuste fiscal mexe nas ações contra o INSS. Mas calma, ainda não está valendo.",
   "desenvolvimento": "1) Pelo texto, documento novo apresentado só na Justiça pode suspender o processo para o INSS reanalisar em até 60 dias, inclusive em casos com precatório ou RPV. 2) Os atrasados passariam a contar da data do pedido no INSS, e a perícia judicial teria de seguir os critérios do INSS. 3) Ainda falta concluir a votação na Câmara e promulgar; por isso, vale conferir se seu pedido ao INSS tem toda a documentação e acompanhar a situação do seu processo.",
   "cta": "Salve e compartilhe com quem tem processo contra o INSS. Ficou com dúvida sobre o seu caso? Comente aqui ou busque orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n106",
+  "date": "2026-12-11",
+  "title": "TRF3 reconhece como especial o trabalho de coletor de lixo (agentes biológicos) e mantém aposentadoria: EPI no PPP não basta para afastar o risco",
+  "subtema": "Coleta urbana de resíduos domiciliares e ruído em indústria reconhecidos como tempo especial com base no PPP; EPI 'eficaz' não afasta a especialidade quando há dúvida sobre a neutralização do risco",
+  "beneficio": "Aposentadoria Especial",
+  "servico": "Aposentadorias e planejamento",
+  "servicos_site": [
+   "Averbação de Períodos Especiais",
+   "Aposentadoria Especial",
+   "Aposentadoria por Tempo de Contribuição"
+  ],
+  "oportunidade": 2,
+  "publico": "Coletores de lixo, garis, trabalhadores de limpeza urbana e de indústrias com ruído, ativos ou que já se aposentaram sem ter o tempo especial contado.",
+  "pq_vender": "Muita gente da limpeza urbana não sabe que o período pode contar como especial e aumentar o tempo de contribuição, o que gera procura por análise de PPP e averbação de períodos especiais.",
+  "o_que": "A 7ª Turma do TRF3, por unanimidade, negou o agravo interno do INSS e manteve a sentença da 1ª Vara Federal de Mogi das Cruzes/SP (Apelação Cível 5000397-77.2023.4.03.6133, relator des. Marcus Orione). Foram reconhecidos como especiais dois períodos: 24/7/1991 a 18/7/1994, em indústria de condutores elétricos com ruído acima do limite, e 20/6/1994 a 14/1/2004, na coleta urbana de lixo domiciliar, com exposição a agentes biológicos. O PPP foi considerado prova suficiente, e o tribunal afirmou que a anotação de EPI eficaz não afasta a especialidade quando há dúvida sobre a efetiva neutralização do risco. Com isso, o segurado tem direito à aposentadoria por tempo de contribuição desde o requerimento administrativo. Quem ganha: o segurado. É decisão de turma num caso concreto, não vinculante, e o INSS ainda pode tentar recurso aos tribunais superiores.",
+  "source": "IBDP (reproduz notícia do TRF3)",
+  "source_type": "Entidade",
+  "url": "https://www.ibdp.org.br/2026/12/11/trf3-confirma-especialidade-do-trabalho-de-coletor-de-lixo-e-assegura-concessao-de-aposentadoria-a-segurado/",
+  "confirmar": "Conferir a notícia original do TRF3 (web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/448462-trf3-confirma-especialidade-do-trabalho-de-coletor, link citado pelo IBDP e não aberto nesta rodada) e o acórdão da ApCiv 5000397-77.2023.4.03.6133. A notícia cita data de início fixada pela sentença em 31/8/2020 e, adiante, 'data do requerimento administrativo': confirmar a data no acórdão antes de publicar.",
+  "theme": "Aposentadoria especial",
+  "outlets": 1,
+  "urgent": "não",
+  "hook1": "Trabalhou na coleta de lixo? Esse tempo pode valer mais na sua aposentadoria.",
+  "hook2": "O INSS disse que o EPI resolvia o risco. A Justiça discordou.",
+  "formato": "Reels/TikTok",
+  "gancho": "Se você trabalhou recolhendo lixo, o INSS pode estar contando esse tempo errado.",
+  "desenvolvimento": "1) O TRF3 reconheceu a coleta de lixo domiciliar como atividade especial pela exposição a agentes biológicos. 2) O PPP foi aceito como prova, e o simples registro de EPI 'eficaz' não afastou o direito. 3) Confira se o seu PPP descreve a atividade e os agentes, e se esse período aparece como especial no seu extrato do INSS.",
+  "cta": "Salve e mande para quem trabalhou ou trabalha na limpeza urbana. Ficou com dúvida sobre o seu PPP? Comente ou busque orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n107",
+  "date": "2026-12-11",
+  "title": "Continuou pagando o INSS depois do parto? TRU da 4ª Região decide que isso, sozinho, não prova que a autônoma seguiu trabalhando nem impede o salário-maternidade",
+  "subtema": "Contribuinte individual com recolhimentos durante o período do salário-maternidade: tese de uniformização afasta presunção de permanência em atividade (art. 71-C da Lei 8.213/1991)",
+  "beneficio": "Outros assuntos",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Salário-Maternidade"
+  ],
+  "oportunidade": 3,
+  "publico": "Mães autônomas, MEIs e contribuintes individuais que tiveram filho e continuaram pagando o INSS, principalmente quem teve o salário-maternidade negado.",
+  "pq_vender": "A negativa do INSS com esse argumento é comum entre autônomas, e a tese dá base para rever pedidos negados dentro do prazo, o que gera procura pelo serviço de salário-maternidade.",
+  "o_que": "A Turma Regional de Uniformização dos JEFs da 4ª Região (RS, SC e PR) julgou em 4/12, por unanimidade, o caso de uma contribuinte individual de Pelotas/RS que teve filho em agosto de 2022 e pediu o salário-maternidade em abril de 2023 (processo 5005794-98.2025.4.04.7110, relatora juíza federal Susana Sbrogio Galia). O INSS negou dizendo que, como ela continuou recolhendo contribuições depois do parto, não teria se afastado do trabalho. O juizado de Santiago/RS deu ganho a ela, mas a 1ª Turma Recursal do RS reformou. A TRU fixou a tese de que o recolhimento de contribuições pela contribuinte individual durante o salário-maternidade 'não gera presunção de permanência em atividade laboral': para negar ou cortar o benefício, o INSS precisa de prova efetiva de que ela continuou trabalhando. Quem ganha: a segurada. Não é concessão imediata: o processo volta à Turma Recursal para novo julgamento com base na tese. A tese orienta os juizados da 4ª Região, não é nacional nem vinculante para o INSS em todo o país.",
+  "source": "IBDP (reproduz notícia do TRF4)",
+  "source_type": "Entidade",
+  "url": "https://www.ibdp.org.br/2026/12/11/contribuicoes-feitas-apos-o-nascimento-do-filho-nao-impedem-recebimento-de-salario-maternidade/",
+  "confirmar": "Conferir a notícia original do TRF4 (trf4.jus.br/trf4/controlador.php?acao=noticia_visualizar&id_noticia=30710, citada pelo IBDP e não aberta nesta rodada) e o acórdão do processo 5005794-98.2025.4.04.7110 na consulta processual do TRF4.",
+  "theme": "Jurisprudência",
+  "outlets": 1,
+  "urgent": "não",
+  "hook1": "Teve bebê e continuou pagando o INSS? Isso não pode tirar seu salário-maternidade.",
+  "hook2": "O INSS negou seu salário-maternidade porque você seguiu contribuindo? Veja o que a Justiça decidiu.",
+  "formato": "Carrossel no Instagram",
+  "gancho": "Mãe autônoma: pagar o carnê do INSS depois do parto não é prova de que você voltou a trabalhar.",
+  "desenvolvimento": "1) Uma turma de uniformização dos juizados do Sul decidiu que contribuir durante o salário-maternidade não faz presumir que a mãe continuou trabalhando. 2) Para negar, o INSS precisa provar que ela de fato trabalhou no período. 3) Se o seu pedido foi negado com esse argumento, guarde a carta de indeferimento e confira o prazo para pedir de novo ou recorrer.",
+  "cta": "Salve e compartilhe com uma mãe autônoma ou MEI. Teve o pedido negado e ficou com dúvida? Comente ou busque orientação de um advogado previdenciarista de confiança."
  }
 ]

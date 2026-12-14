@@ -3171,5 +3171,34 @@
   "gancho": "Uma aposentadoria por idade foi anulada porque o tempo de contribuição foi contado só pelo simulador do Meu INSS.",
   "desenvolvimento": "1) O simulador é uma estimativa: o que vale é o cálculo oficial do INSS, com os períodos validados no CNIS. 2) Antes de pedir, confira o extrato do CNIS: vínculo sem data de saída, salário zerado ou contribuição com pendência podem ficar de fora. 3) Com as regras de pontos e idade mudando em 1º/01/2027, decidir a data do pedido com base em conta errada pode custar caro.",
   "cta": "Salve para conferir seu CNIS antes de pedir a aposentadoria e compartilhe com quem está usando o simulador. Dúvidas? Comente ou busque orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n113",
+  "date": "2026-12-14",
+  "title": "Auxílio-doença negado no Atestmed: segurada recorre ao CRPS sem documento novo e ganha, mas recebe só 3 dias porque pediu depois de 30 dias de afastamento",
+  "subtema": "Recurso administrativo ao CRPS reverte negativa do Atestmed com reavaliação da Perícia Médica Federal; pagamento limitado pela regra do art. 72, III, do Decreto 3.048/1999 (pedido após o 30º dia de afastamento)",
+  "beneficio": "Benefício por Incapacidade",
+  "theme": "Benefícios por incapacidade",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Auxílio por Incapacidade Temporária",
+   "Concessão e Revisão de Benefício Previdenciário"
+  ],
+  "oportunidade": 2,
+  "publico": "Quem teve o auxílio-doença negado pelo Atestmed (análise só por atestado) e quem está afastado do trabalho e ainda não fez o pedido ao INSS.",
+  "pq_vender": "Mostra que a negativa do Atestmed pode ser revertida no recurso administrativo e que a demora em pedir reduz o que se recebe, o que leva o segurado a buscar orientação para pedir e recorrer no tempo certo.",
+  "o_que": "Segundo o Previdenciarista (14/12/2026), o Conselho de Recursos da Previdência Social (CRPS), instância administrativa de recursos contra o INSS, reverteu a negativa de um auxílio por incapacidade temporária (auxílio-doença) que tinha sido negado na análise documental do Atestmed. A segurada recorreu dentro do prazo de 30 dias e, sem apresentar documentos novos, a Perícia Médica Federal reconheceu a doença e a incapacidade de 29/03/2026 a 12/05/2026 (processo administrativo 44233.865354/2026-81). Mas, como o pedido só foi feito em 10/05/2026, mais de 30 dias depois do afastamento, o art. 72, III, do Decreto 3.048/1999 manda pagar a partir da data do requerimento: ela recebe apenas de 10 a 12/05/2026, três dias. Quem ganha: quem teve o pedido negado no Atestmed e recorre. Quem perde: quem demora para pedir o benefício. É decisão administrativa de um caso concreto, sem efeito vinculante; a matéria não informa a data do julgamento nem a categoria da segurada.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/segurada-reverte-negativa-do-inss-sem-novos-documentos/",
+  "confirmar": "Só o Previdenciarista noticiou nesta rodada, sem link para a decisão. Antes de publicar, conferir o acórdão do CRPS pelo processo 44233.865354/2026-81 na consulta de processos do CRPS (gov.br/previdencia) e o texto do art. 72, III, do Decreto 3.048/1999 no Planalto.",
+  "outlets": 1,
+  "urgent": "não",
+  "hook1": "Seu auxílio-doença foi negado no Atestmed? Dá para recorrer, mesmo sem documento novo.",
+  "hook2": "Ela ganhou o auxílio-doença no recurso e recebeu só 3 dias. Sabe por quê?",
+  "formato": "Reels/TikTok",
+  "gancho": "Ela ficou mais de 40 dias afastada, ganhou o auxílio-doença no recurso e recebeu só 3 dias.",
+  "desenvolvimento": "1) A negativa do Atestmed não é a palavra final: o recurso ao CRPS, dentro de 30 dias, pode levar a nova avaliação da perícia, mesmo sem documento novo. 2) Atenção à data do pedido: quando o benefício é pedido depois do 30º dia de afastamento, o INSS só paga a partir da data do requerimento. 3) Guarde a carta de indeferimento e os atestados, e confira os prazos assim que se afastar do trabalho.",
+  "cta": "Salve e compartilhe com quem está afastado ou teve o auxílio negado. Ficou com dúvida sobre o seu caso? Comente ou busque orientação de um advogado previdenciarista de confiança."
  }
 ]

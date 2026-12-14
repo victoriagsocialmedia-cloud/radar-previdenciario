@@ -3080,5 +3080,37 @@
   "gancho": "Quem cuida de um familiar com deficiência ou idoso muitas vezes vê o BPC ser negado por causa da própria renda. O Senado deu um primeiro passo para mudar isso.",
   "desenvolvimento": "1) Uma comissão do Senado aprovou proposta para tirar do cálculo do BPC até 1 salário mínimo da renda do familiar cuidador. 2) Ainda não é lei: o projeto precisa passar pelo Congresso, ser sancionado e regulamentado; até lá, vale a regra atual. 3) Enquanto isso, confira se o CadÚnico está atualizado e se a renda da família foi calculada corretamente, porque alguns benefícios já não entram na conta hoje.",
   "cta": "Salve e compartilhe com quem cuida de alguém em casa. Comente 'cuidador' se quiser que a gente acompanhe esse projeto, e em caso de dúvida sobre o seu BPC busque orientação de um profissional de confiança."
+ },
+ {
+  "id": "n110",
+  "date": "2026-12-12",
+  "title": "Ajuste fiscal virou Emenda Constitucional 143: novas regras para ações contra o INSS, BPC e precatórios, e OAB pede ao STF que suspenda os trechos",
+  "subtema": "EC 143/2026 (ex-PEC 26/2026) promulgada em 11/12: atrasados a partir do pedido no INSS, perícia judicial com critérios do INSS, suspensão do processo por até 60 dias para reanálise de documento novo, regras aplicadas a RPV e precatórios; CFOAB ajuizou ADI com pedido de liminar em 12/12",
+  "beneficio": "Outros assuntos",
+  "theme": "Legislativo",
+  "servico": "Revisões e descontos indevidos",
+  "servicos_site": [
+   "Concessão e Revisão de Benefício Previdenciário",
+   "BPC - Deficiente",
+   "BPC - Idoso",
+   "Auxílio por Incapacidade Temporária",
+   "Aposentadoria por Incapacidade Permanente"
+  ],
+  "oportunidade": 3,
+  "publico": "Quem tem ação contra o INSS em andamento, precatório ou RPV a receber, ou pedido negado (principalmente BPC e benefícios por incapacidade) e pensa em ir à Justiça.",
+  "pq_vender": "Deixou de ser proposta: a emenda foi promulgada e gera dúvida imediata sobre processos em curso, atrasados e a importância de levar toda a documentação já no pedido ao INSS, enquanto o STF analisa o pedido da OAB.",
+  "o_que": "O Congresso promulgou na sexta, 11/12/2026, a Emenda Constitucional 143, de 2026 (origem: PEC 26/2026 do ajuste fiscal), segundo a Agência Senado. Pela análise da redação final feita pelo escritório Barbieri Advogados (12/12), a emenda acrescenta parágrafos ao art. 195 da Constituição: 1) o início do pagamento de benefícios previdenciários e assistenciais observa a data do pedido no INSS; 2) perícias e avaliações judiciais devem usar os mesmos instrumentos e critérios da via administrativa, 'na forma da lei', e o juiz que discordar do laudo administrativo precisa fundamentar; 3) se surgir documento ou fato novo não analisado pelo INSS, o processo é suspenso para reanálise em até 60 dias; 4) essas regras se aplicam também a RPV e precatórios. A emenda vale a partir da publicação; a data no Diário Oficial ainda não estava confirmada nas matérias lidas. No sábado, 12/12, o Conselho Federal da OAB entrou no STF com ação direta de inconstitucionalidade (ADI), com pedido de liminar, contra esses trechos e contra as regras que permitem suspender o pagamento de precatórios já expedidos (Jovem Pan, A Crítica, Bahia Notícias). A OAB pede julgamento antes do recesso ou decisão individual do relator ou da Presidência durante o recesso. Número da ADI e relator ainda não divulgados. Quem perde, se as regras forem mantidas: segurados com processo ou atrasados a receber, sobretudo no BPC. Ainda não há decisão do STF; vários pontos dependem de lei e de regulamentação.",
+  "source": "Agência Senado",
+  "source_type": "Oficial",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+  "confirmar": "Promulgação confirmada na Agência Senado e na Agência Brasil (11/12/2026); as notas oficiais não detalham as regras do INSS. Os parágrafos do art. 195 vêm da análise da Barbieri Advogados sobre a redação final da Câmara (barbieriadvogados.com/ec-143-2026-acoes-contra-inss/). A ADI da OAB foi lida em Jovem Pan (13/12), A Crítica (13/12) e Bahia Notícias (14/12); Migalhas também noticiou, mas não abriu. Antes de publicar, conferir o texto da EC 143/2026 no Planalto ou no DOU (data de publicação e redação exata dos §§ do art. 195) e o número, relator e andamento da ADI no portal do STF.",
+  "outlets": 6,
+  "urgent": "sim",
+  "hook1": "Tem processo contra o INSS? A emenda do ajuste fiscal já foi promulgada e mexe nos seus atrasados.",
+  "hook2": "BPC ou auxílio-doença na Justiça: o que muda com a Emenda 143 e por que a OAB foi ao STF?",
+  "formato": "Reels/TikTok",
+  "gancho": "Não é mais proposta: a Emenda 143 foi promulgada e muda regras das ações contra o INSS. E a OAB já pediu ao STF para suspender.",
+  "desenvolvimento": "1) Pela emenda, os atrasados passam a contar da data do pedido no INSS e a perícia judicial deve seguir os critérios do INSS. 2) Documento novo apresentado só na Justiça pode suspender o processo por até 60 dias para o INSS reanalisar, inclusive em casos com RPV ou precatório. 3) A OAB pediu liminar no STF contra esses pontos; enquanto não houver decisão, vale conferir se seu pedido ao INSS tem toda a documentação e acompanhar seu processo.",
+  "cta": "Salve e compartilhe com quem tem processo ou precatório contra o INSS. Ficou com dúvida sobre o seu caso? Comente aqui ou busque orientação de um advogado previdenciarista de confiança."
  }
 ]

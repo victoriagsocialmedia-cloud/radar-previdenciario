@@ -3219,8 +3219,8 @@
   "source": "Jurinews",
   "source_type": "Portal",
   "url": "https://jurinews.com.br/en/destaques-ultimas/benefit-requires-disability-of-more-than-15-days-even-for-insured-in-free-period-decides-trf-4",
-  "confirmar": "Nesta rodada só foi possível ler a matéria do Jurinews (edição em inglês). A notícia oficial do TRF4 ('Benefício exige incapacidade superior a 15 dias mesmo para segurado em período de graça', 14/12/2026, trf4.jus.br, notícia id 30727) apareceu na listagem do site, mas não abriu. Antes de publicar, conferir essa notícia do TRF4 e o acórdão da TRU pelo processo 5049182-52.2023.4.04.7100 no eproc do TRF4, além do art. 59 da Lei 8.213/1991 e do art. 75 do Decreto 3.048/1999 no Planalto.",
-  "outlets": 2,
+  "confirmar": "Nesta rodada só foi possível ler a matéria do Jurinews (edição em inglês). A notícia oficial do TRF4 ('Benefício exige incapacidade superior a 15 dias mesmo para segurado em período de graça', 14/12/2026, trf4.jus.br, notícia id 30727) apareceu na listagem do site, mas não abriu. Antes de publicar, conferir essa notícia do TRF4 e o acórdão da TRU pelo processo 5049182-52.2023.4.04.7100 no eproc do TRF4, além do art. 59 da Lei 8.213/1991 e do art. 75 do Decreto 3.048/1999 no Planalto. Também noticiado pelo Previdenciarista (15/12/2026, https://previdenciarista.com/blog/justica-aplica-regra-dos-15-dias-e-nega-auxilio-doenca-a-desempregada/), que informa sessão da TRU em 04/12, e pelo IBDP (15/12/2026, https://www.ibdp.org.br/2026/12/15/beneficio-exige-incapacidade-superior-a-15-dias-mesmo-para-segurado-em-periodo-de-graca/).",
+  "outlets": 4,
   "urgent": "não",
   "hook1": "Ficou internado uma semana? O INSS pode não pagar auxílio-doença. Entenda por quê.",
   "hook2": "Desempregado e doente por poucos dias: tem direito ao auxílio-doença?",
@@ -3228,5 +3228,34 @@
   "gancho": "Ela ficou 7 dias internada, estava sem emprego e pediu auxílio-doença. A Justiça disse não.",
   "desenvolvimento": "1) Pela lei, o auxílio-doença exige incapacidade por mais de 15 dias seguidos, e a TRU da 4ª Região decidiu que isso vale também para quem está desempregado no período de graça. 2) Afastamentos de até 15 dias, em regra, não geram o benefício; guarde atestados e laudos com as datas certinhas de início e fim da incapacidade. 3) Se a incapacidade continuar ou voltar, confira se o novo período soma mais de 15 dias e se você ainda mantém a qualidade de segurado.",
   "cta": "Salve e compartilhe com quem está afastado ou sem emprego. Ficou com dúvida sobre o seu caso? Comente ou busque orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n115",
+  "date": "2026-12-15",
+  "title": "Salário mínimo de 2027 deve ir a R$ 1.743 e o limite de renda do BPC sobe para R$ 435,75 por pessoa: famílias negadas em 2026 podem voltar a se enquadrar",
+  "subtema": "Efeito do reajuste do salário mínimo (INPC de novembro) sobre o critério de renda de 1/4 do salário mínimo por pessoa do BPC/LOAS (art. 20, § 3º, da Lei 8.742/1993) e sobre o valor do benefício",
+  "beneficio": "BPC/LOAS",
+  "theme": "BPC/LOAS",
+  "servico": "BPC/LOAS e pensão por morte",
+  "servicos_site": [
+   "BPC - Idoso",
+   "BPC - Deficiente"
+  ],
+  "oportunidade": 3,
+  "publico": "Idosos de 65 anos ou mais e pessoas com deficiência de baixa renda, especialmente famílias que tiveram o BPC negado em 2026 por renda um pouco acima do limite.",
+  "pq_vender": "O novo limite pode mudar o resultado de quem ficou de fora por poucos reais, mas não há revisão automática: é preciso novo pedido com CadÚnico e composição familiar corretos, o que gera procura por orientação.",
+  "o_que": "Com o INPC de novembro divulgado pelo IBGE, a regra de reajuste leva o salário mínimo de R$ 1.621 para R$ 1.743 em janeiro de 2027 (alta de cerca de 7,5%), valor que ainda depende de decreto presidencial. Segundo o Previdenciarista (15/12/2026), isso tem dois efeitos no BPC: o benefício sobe R$ 122 (acompanha o mínimo) e o limite de renda para ter direito, de 1/4 do salário mínimo por pessoa da família, passa de R$ 405,25 para R$ 435,75. Exemplo da matéria: família de 3 pessoas com renda total de R$ 1.290 (R$ 430 por pessoa) ficava acima do limite em 2026 e passaria a se enquadrar em 2027. Quem ganha: famílias que estavam pouco acima do corte. Atenção: não existe concessão automática para quem foi negado; é preciso fazer novo requerimento, com CadÚnico atualizado, e o INSS continua analisando renda, composição do grupo familiar e, no caso da pessoa com deficiência, a avaliação médica e social. Não é decisão judicial nem mudança de lei: é o efeito do reajuste anual sobre a regra que já existe.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/novo-salario-minimo-pode-ampliar-o-acesso-ao-bpc-em-2027",
+  "confirmar": "Lido no Previdenciarista (15/12/2026). O valor de R$ 1.743 também foi noticiado pela Exame (https://exame.com/brasil/salario-minimo-em-2027-tera-alta-de-r-122-com-inpc-de-novembro-entenda-o-valor/, não aberta nesta rodada) e outros portais, mas ainda não é oficial: antes de publicar, conferir se o decreto do salário mínimo de 2027 já saiu no Diário Oficial (in.gov.br) e o art. 20 da Lei 8.742/1993 no Planalto. Se o valor final for diferente, recalcular o limite (1/4 do mínimo).",
+  "outlets": 3,
+  "urgent": "sim",
+  "hook1": "Seu BPC foi negado por renda alta? Em janeiro o limite muda.",
+  "hook2": "R$ 30 a mais no limite de renda podem fazer sua família ter direito ao BPC em 2027.",
+  "formato": "Reels/TikTok",
+  "gancho": "Teve o BPC negado porque a renda da família passou um pouco do limite? Em janeiro de 2027 essa conta muda.",
+  "desenvolvimento": "1) Com o salário mínimo previsto de R$ 1.743, o limite do BPC deve subir de R$ 405,25 para R$ 435,75 por pessoa da família (valor ainda depende de decreto). 2) Quem foi negado não recebe automaticamente: é preciso fazer um novo pedido. 3) Antes de pedir, atualize o CadÚnico e confira quem entra na conta da renda: nem todo parente que mora na casa conta, e alguns benefícios de idosos ou pessoas com deficiência da família podem ser descontados.",
+  "cta": "Salve este vídeo e mande para quem teve o BPC negado. Ficou com dúvida se a sua família se encaixa? Comente aqui ou busque orientação de um advogado previdenciarista de confiança."
  }
 ]

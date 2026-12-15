@@ -3200,5 +3200,33 @@
   "gancho": "Ela ficou mais de 40 dias afastada, ganhou o auxílio-doença no recurso e recebeu só 3 dias.",
   "desenvolvimento": "1) A negativa do Atestmed não é a palavra final: o recurso ao CRPS, dentro de 30 dias, pode levar a nova avaliação da perícia, mesmo sem documento novo. 2) Atenção à data do pedido: quando o benefício é pedido depois do 30º dia de afastamento, o INSS só paga a partir da data do requerimento. 3) Guarde a carta de indeferimento e os atestados, e confira os prazos assim que se afastar do trabalho.",
   "cta": "Salve e compartilhe com quem está afastado ou teve o auxílio negado. Ficou com dúvida sobre o seu caso? Comente ou busque orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n114",
+  "date": "2026-12-15",
+  "title": "Ficou internado menos de 16 dias? TRU da 4ª Região decide que auxílio-doença exige incapacidade de mais de 15 dias, mesmo para quem está desempregado no período de graça",
+  "subtema": "Requisito de incapacidade superior a 15 dias consecutivos (art. 59 da Lei 8.213/1991) para o auxílio por incapacidade temporária de qualquer segurado, inclusive em período de graça; ressalvadas as hipóteses dos §§ 3º a 5º do art. 75 do Decreto 3.048/1999",
+  "beneficio": "Benefício por Incapacidade",
+  "theme": "Benefícios por incapacidade",
+  "servico": "Benefícios por incapacidade",
+  "servicos_site": [
+   "Auxílio por Incapacidade Temporária"
+  ],
+  "oportunidade": 2,
+  "publico": "Desempregados, autônomos e contribuintes individuais que ficaram afastados por doença ou internação por poucos dias e pensam em pedir auxílio-doença ao INSS.",
+  "pq_vender": "Esclarece uma dúvida comum sobre quem tem direito ao auxílio-doença em afastamentos curtos e leva o segurado a buscar orientação antes de pedir ou recorrer, para avaliar se o período de incapacidade e a qualidade de segurado se encaixam nas regras.",
+  "o_que": "Segundo o Jurinews (15/12/2026), com base em notícia do TRF4 publicada em 14/12/2026, a Turma Regional de Uniformização (TRU) dos Juizados Especiais Federais da 4ª Região (RS, SC e PR) decidiu, por maioria, que o auxílio por incapacidade temporária (auxílio-doença) só é devido quando a incapacidade dura mais de 15 dias consecutivos, para qualquer tipo de segurado. O caso: uma mulher desempregada, ainda no período de graça (quando a pessoa mantém a qualidade de segurada mesmo sem contribuir), ficou internada com infecção bacteriana de 15/11 a 21/11/2022, 7 dias. O Juizado de Porto Alegre tinha concedido o benefício, mas a 4ª Turma Recursal do RS reformou, e a TRU manteve a negativa (processo 5049182-52.2023.4.04.7100, voto vencedor da juíza federal Marina Vasques Duarte). A tese ressalva as situações dos §§ 3º, 4º e 5º do art. 75 do Decreto 3.048/1999. Quem perde: quem ficou incapaz por 15 dias ou menos, inclusive quem não tem empregador. É uma tese de uniformização regional (vale como orientação para os Juizados da 4ª Região), não é vinculante para todo o país e a matéria não informa se ainda cabe recurso à TNU.",
+  "source": "Jurinews",
+  "source_type": "Portal",
+  "url": "https://jurinews.com.br/en/destaques-ultimas/benefit-requires-disability-of-more-than-15-days-even-for-insured-in-free-period-decides-trf-4",
+  "confirmar": "Nesta rodada só foi possível ler a matéria do Jurinews (edição em inglês). A notícia oficial do TRF4 ('Benefício exige incapacidade superior a 15 dias mesmo para segurado em período de graça', 14/12/2026, trf4.jus.br, notícia id 30727) apareceu na listagem do site, mas não abriu. Antes de publicar, conferir essa notícia do TRF4 e o acórdão da TRU pelo processo 5049182-52.2023.4.04.7100 no eproc do TRF4, além do art. 59 da Lei 8.213/1991 e do art. 75 do Decreto 3.048/1999 no Planalto.",
+  "outlets": 2,
+  "urgent": "não",
+  "hook1": "Ficou internado uma semana? O INSS pode não pagar auxílio-doença. Entenda por quê.",
+  "hook2": "Desempregado e doente por poucos dias: tem direito ao auxílio-doença?",
+  "formato": "Reels/TikTok",
+  "gancho": "Ela ficou 7 dias internada, estava sem emprego e pediu auxílio-doença. A Justiça disse não.",
+  "desenvolvimento": "1) Pela lei, o auxílio-doença exige incapacidade por mais de 15 dias seguidos, e a TRU da 4ª Região decidiu que isso vale também para quem está desempregado no período de graça. 2) Afastamentos de até 15 dias, em regra, não geram o benefício; guarde atestados e laudos com as datas certinhas de início e fim da incapacidade. 3) Se a incapacidade continuar ou voltar, confira se o novo período soma mais de 15 dias e se você ainda mantém a qualidade de segurado.",
+  "cta": "Salve e compartilhe com quem está afastado ou sem emprego. Ficou com dúvida sobre o seu caso? Comente ou busque orientação de um advogado previdenciarista de confiança."
  }
 ]

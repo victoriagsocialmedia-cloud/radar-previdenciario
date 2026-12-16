@@ -3286,5 +3286,37 @@
   "gancho": "Vai ser pai em 2027? A licença-paternidade muda em janeiro e agora existe um benefício pago pela Previdência.",
   "desenvolvimento": "1) A licença sobe de 5 para 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029. 2) Não é só para quem tem carteira assinada: MEI, autônomo, doméstico, avulso e trabalhador rural também passam a ter direito, com valor que depende da categoria e das contribuições. 3) Confira se o seu CNIS e as suas contribuições estão em dia, porque o valor de quem contribui por conta própria é calculado sobre elas; o passo a passo do pedido ainda depende de regulamentação do INSS.",
   "cta": "Salve este post e mande para um futuro papai. Ficou em dúvida se você se encaixa? Comente aqui ou busque a orientação de um advogado previdenciarista de confiança."
+ },
+ {
+  "id": "n117",
+  "date": "2026-12-16",
+  "title": "Desconto de consignado que você não fez: TRU da 4ª Região decide que o prazo de 5 anos para pedir o dinheiro de volta conta do ÚLTIMO desconto, não do primeiro",
+  "subtema": "Prescrição quinquenal contada da data do último desconto em ações de restituição e indenização por consignado/RMC não autorizado contra o INSS e o banco; sem perda do direito em relação ao INSS, por ser dever contínuo de fiscalização",
+  "beneficio": "Outros assuntos",
+  "servico": "Revisões e descontos indevidos",
+  "servicos_site": [
+   "Outros Serviços"
+  ],
+  "oportunidade": 3,
+  "publico": "Aposentados e pensionistas do INSS com desconto de empréstimo ou cartão consignado (RMC) que não reconhecem, inclusive descontos antigos, de mais de 5 anos.",
+  "pq_vender": "Muita gente acha que perdeu o direito por o desconto ter começado há muitos anos; a tese reabre a dúvida e leva o segurado a buscar orientação para conferir extratos e prazos do seu caso, sem promessa de resultado.",
+  "o_que": "Segundo o Previdenciarista (16/12/2026), com base em informação do TRF4, a Turma Regional de Uniformização (TRU) dos Juizados Especiais Federais da 4ª Região (RS, SC e PR), em sessão de 04/12/2026, decidiu por maioria que, nas ações contra o INSS por descontos de consignado não autorizados, o prazo de 5 anos para pedir a devolução e indenização é contado a partir do último desconto, e não do primeiro. O caso: uma aposentada de 74 anos de Lajeado do Bugre (RS) teve descontos de cartão consignado (RMC) do Banco BMG desde dezembro de 2015 e só entrou na Justiça em fevereiro de 2026; o Juizado de Erechim e a 5ª Turma Recursal do RS tinham dito que o pedido contra o INSS estava prescrito. A TRU entendeu que o dever do INSS de fiscalizar os descontos é contínuo. Quem ganha: quem sofre descontos indevidos há muito tempo e ainda tem descontos recentes. Atenção: o processo volta à Turma Recursal para novo julgamento, a devolução ainda não foi concedida, a tese é de uniformização regional (orienta os Juizados da 4ª Região, não vale para todo o país) e a matéria não informa se cabe recurso à TNU.",
+  "source": "Previdenciarista",
+  "source_type": "Entidade",
+  "url": "https://previdenciarista.com/blog/justica-define-prazo-para-contestar-consignado-indevido-do-inss/",
+  "confirmar": "Só foi possível ler a matéria do Previdenciarista; a notícia oficial do TRF4 não foi localizada nesta rodada e a matéria não traz número de processo. Antes de publicar, conferir a notícia e o acórdão da TRU da 4ª Região (sessão de 04/12/2026) em trf4.jus.br / eproc.",
+  "theme": "Descontos indevidos",
+  "outlets": 1,
+  "urgent": "não",
+  "hook1": "Desconto de consignado há mais de 5 anos no seu benefício? Pode não ser tarde para questionar.",
+  "hook2": "O prazo para pedir de volta o consignado que você não fez começa quando?",
+  "formato": "Reels/TikTok",
+  "gancho": "Ela teve desconto de consignado por 10 anos sem ter contratado. A Justiça disse que o prazo ainda não tinha acabado.",
+  "desenvolvimento": "1) A TRU da 4ª Região decidiu que o prazo de 5 anos para pedir a devolução conta do último desconto, não do primeiro. 2) Puxe o extrato de empréstimos (Hiscon) e o histórico de créditos (HISCRE) no Meu INSS e veja desde quando e até quando o desconto aparece. 3) A decisão é regional e o caso ainda será rejulgado; cada situação depende dos documentos e das datas.",
+  "cta": "Salve e compartilhe com aposentados da família. Viu um desconto que não reconhece? Comente ou busque orientação de um advogado previdenciarista de confiança.",
+  "summary": "TRU da 4ª Região (04/12/2026): prazo de 5 anos para contestar consignado indevido contra o INSS conta do último desconto.",
+  "video": "",
+  "static": "",
+  "stories": ""
  }
 ]
